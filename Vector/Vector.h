@@ -8,7 +8,7 @@ public:
 	Vector(int size, int* arr);
 
 	void addElement(int num);
-	void removeElement(int num);
+	void removeElement();
 
 	void displayArr() const;
 
