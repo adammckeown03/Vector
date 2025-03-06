@@ -6,7 +6,7 @@ using namespace std;
 Vector::Vector(int size, int* arr)
 {
 	_size = size;
-	_arr = arr;
+	_arr = new int[size];
 }
 
 Vector::~Vector()
@@ -47,7 +47,7 @@ void Vector::removeElement()
 
 void Vector::setSize(int size)
 {
-	if (size < ((sizeof(_arr)) / (sizeof(_arr[0]))) || size > sizeof(_arr))
+	if (size != _size)
 	{
 		throw invalid_argument("Size cannot be smaller than size of array.");
 	}
@@ -83,7 +83,7 @@ int main()
 
 	cout << "\nVector size : " << vector.getSize() << endl;
 
-	vector.setSize(2);
+	vector.setSize(4);
 	cout << "\nVector size : " << vector.getSize() << endl;
 
 	return 0;
