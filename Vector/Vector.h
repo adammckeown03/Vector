@@ -4,7 +4,13 @@
 class Vector
 {
 public:
-	Vector(int size);
+	Vector() {};
+	Vector(int size, int* arr);
+
+	void addElement(int num);
+	void removeElement(int num);
+
+	void displayArr() const;
 
 
 protected:
@@ -12,8 +18,8 @@ protected:
 
 
 private:
-	int _size;
-	char* _storage = nullptr;
+	int size;
+	int* arr;
 };
 
 #endif
