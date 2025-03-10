@@ -16,6 +16,7 @@ public:
 
 	void displayArr() const;
 
+	static int getObjectCount() { return objectCount; }
 
 protected:
 
@@ -25,6 +26,8 @@ private:
 	size_t length;
 	size_t capacity;
 	int* arr;
+
+	static int objectCount;
 };
 
 #endif

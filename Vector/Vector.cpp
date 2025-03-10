@@ -4,11 +4,13 @@ using namespace std;
 
 Vector::Vector() : arr(new int[1]), capacity(1), length(0)
 {
+	objectCount++;
 	cout << "Default constructor called.\n" << endl;
 }
 
 Vector::Vector(size_t size) : arr(new int[size]), capacity(size), length(0)
 {
+	objectCount++;
 	cout << "Paramaterised constructor called.\n" << endl;
 }
 
@@ -59,6 +61,7 @@ void Vector::displayArr() const
 	}
 }
 
+int Vector::objectCount = 0;
 
 int main()
 {
@@ -79,6 +82,7 @@ int main()
 	vector.displayArr();
 
 	cout << "Vector size : " << vector.getLength() << "\n" << endl;
+	cout << "Object count: " << vector.getObjectCount() << "\n" << endl;
 
 	//Vector* vector = new Vector(5);
 
