@@ -6,7 +6,10 @@ class Vector
 public:
 	Vector();
 	Vector(size_t size);
+	Vector(const Vector& other);
 	~Vector();
+
+	Vector& operator=(const Vector& other);
 
 	void addElement(int num);
 	void removeElement();
@@ -19,8 +22,6 @@ public:
 	static int getObjectCount() { return objectCount; }
 
 protected:
-
-
 
 private:
 	size_t length;

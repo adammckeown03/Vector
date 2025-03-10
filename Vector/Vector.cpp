@@ -2,23 +2,38 @@
 #include <iostream>
 using namespace std;
 
+// Default Constructor
 Vector::Vector() : arr(new int[1]), capacity(1), length(0)
 {
 	objectCount++;
 	cout << "Default constructor called.\n" << endl;
 }
 
+// Paramaterised Constructor
 Vector::Vector(size_t size) : arr(new int[size]), capacity(size), length(0)
 {
 	objectCount++;
 	cout << "Paramaterised constructor called.\n" << endl;
 }
 
+//Copy Constructor
+Vector::Vector(const Vector& other) : arr(new int[other.capacity]), capacity(other.capacity), length(other.length)
+{
+	for (size_t i = 0; i < length; i++)
+	{
+		arr[i] = other.arr[i];
+	}
+	objectCount++;
+	cout << "Copy constructor called.\n" << endl;
+}
+
+// Destructor
 Vector::~Vector()
 {
 	cout << "Vector object is being deleted.\n" << endl;
 }
 
+// Add to end of Vector
 void Vector::addElement(int num)
 {
 	if (length == capacity)
@@ -29,6 +44,7 @@ void Vector::addElement(int num)
 	arr[length++] = num;
 }
 
+// Remove from end of Vector
 void Vector::removeElement()
 {
 	if (length > 0)
@@ -38,6 +54,7 @@ void Vector::removeElement()
 	cout << "Last element is being removed from the array.\n" << endl;
 }
 
+// Resizes the vector
 void Vector::resize()
 {
 	int* newArr = new int[capacity * 2];
@@ -45,12 +62,12 @@ void Vector::resize()
 	{
 		newArr[i] = arr[i];
 	}
-	//delete[] _arr;
+	delete[] arr;
 	arr = newArr;
 	capacity *= 2;
 }
 
-
+// Display the elements of the vector
 void Vector::displayArr() const
 {
 	cout << "Displaying Vector Indexes.\n" << endl;
@@ -63,26 +80,59 @@ void Vector::displayArr() const
 
 int Vector::objectCount = 0;
 
+// Copy Assignment
+Vector& Vector::operator=(const Vector& other)
+{
+	if (&other != this)
+	{
+		delete[] arr;
+		arr = new int[other.capacity];
+		capacity = other.capacity;
+		length = other.length;
+		for (size_t i = 0; i < length; i++)
+		{
+			arr[i] = other.arr[i];
+		}
+	}
+	cout << "Copy Assignment Invoked.\n" << endl;
+	return *this;
+}
+
 int main()
 {
 
-	Vector vector;
+	Vector v1;
 
-	vector.addElement(3);
-	vector.addElement(6);
-	vector.addElement(7);
+	v1.addElement(3);
+	v1.addElement(6);
+	v1.addElement(7);
 
-	cout << "Vector size : " << vector.getLength() << "\n" << endl;
+	//cout << "Vector size : " << v1.getLength() << "\n" << endl;
 
-	vector.displayArr();
+	v1.displayArr();
 
-	vector.removeElement();
-	vector.addElement(10);
+	v1.removeElement();
+	v1.addElement(10);
 
-	vector.displayArr();
+	v1.displayArr();
 
-	cout << "Vector size : " << vector.getLength() << "\n" << endl;
-	cout << "Object count: " << vector.getObjectCount() << "\n" << endl;
+	//cout << "Vector size : " << v1.getLength() << "\n" << endl;
+	//cout << "Object count: " << v1.getObjectCount() << "\n" << endl;
+
+	Vector v2 = v1;
+
+	v2.addElement(12);
+	v2.displayArr();
+
+	Vector v3;
+	v3 = v2;
+
+	v3.displayArr();
+	v3.addElement(14);
+
+	v3.displayArr();
+
+	v2.displayArr();
 
 	//Vector* vector = new Vector(5);
 
