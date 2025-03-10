@@ -27,6 +27,16 @@ Vector::Vector(const Vector& other) : arr(new int[other.capacity]), capacity(oth
 	cout << "Copy constructor called.\n" << endl;
 }
 
+// Move Constructor
+Vector::Vector(Vector&& other) noexcept : arr(other.arr), capacity(other.capacity), length(other.length)
+{
+	other.arr = nullptr;
+	other.capacity = 0;
+	other.length = 0;
+	objectCount++;
+	cout << "Move Constructor Called.\n" << endl;
+}
+
 // Destructor
 Vector::~Vector()
 {
@@ -98,6 +108,24 @@ Vector& Vector::operator=(const Vector& other)
 	return *this;
 }
 
+// Move Assignment
+Vector& Vector::operator=(Vector&& other) noexcept
+{
+	if (&other != this)
+	{
+		delete[] arr;
+		arr = other.arr;
+		capacity = other.capacity;
+		length = other.length;
+
+		other.arr = nullptr;
+		other.capacity = 0;
+		other.length = 0;
+	}
+	cout << "Move Assignment Invoked.\n" << endl;
+	return *this;
+}
+
 int main()
 {
 
@@ -114,7 +142,7 @@ int main()
 	v1.removeElement();
 	v1.addElement(10);
 
-	v1.displayArr();
+	//v1.displayArr();
 
 	//cout << "Vector size : " << v1.getLength() << "\n" << endl;
 	//cout << "Object count: " << v1.getObjectCount() << "\n" << endl;
@@ -122,17 +150,17 @@ int main()
 	Vector v2 = v1;
 
 	v2.addElement(12);
-	v2.displayArr();
+	//v2.displayArr();
 
 	Vector v3;
 	v3 = v2;
 
-	v3.displayArr();
+	//v3.displayArr();
 	v3.addElement(14);
 
-	v3.displayArr();
+	//v3.displayArr();
 
-	v2.displayArr();
+	//v2.displayArr();
 
 	//Vector* vector = new Vector(5);
 
@@ -150,6 +178,13 @@ int main()
 	//vector->displayArr();
 
 	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
+
+	Vector v4 = move(v1);
+	v4.displayArr();
+
+	Vector v5;
+	v5 = move(v3);
+	v5.displayArr();
 
 	return 0;
 }
