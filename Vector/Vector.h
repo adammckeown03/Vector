@@ -52,4 +52,10 @@ private:
 	static int objectCount;	// Static member to track object instances
 };
 
+// Function to take vector as an argument
+void useVector(Vector v);
+
+// Function to return a vector
+Vector createVector();
+
 #endif
