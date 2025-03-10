@@ -2,74 +2,100 @@
 #include <iostream>
 using namespace std;
 
-Vector::Vector(size_t size, int* arr)
+Vector::Vector() : arr(new int[1]), capacity(1), length(0)
 {
-	_size = size;
-	_arr = new int[size];
-	_capacity = sizeof(_arr);
+	cout << "Default constructor called.\n" << endl;
+}
+
+Vector::Vector(size_t size) : arr(new int[size]), capacity(size), length(0)
+{
+	cout << "Paramaterised constructor called.\n" << endl;
 }
 
 Vector::~Vector()
 {
-	cout << "\nVector object is being deleted." << endl;
+	cout << "Vector object is being deleted.\n" << endl;
 }
 
 void Vector::addElement(int num)
 {
-	if (_size == _capacity)
+	if (length == capacity)
 	{
 		resize();
 	}
-	cout << "\n" << num << " is being added to the array." << endl;
-	_arr[_size++] = num;
+	cout << num << " is being added to the array.\n" << endl;
+	arr[length++] = num;
 }
 
 void Vector::removeElement()
 {
-	if (_size > 0)
+	if (length > 0)
 	{
-		_size--;
+		length--;
 	}
-	cout << "\nLast element is being removed from the array." << endl;
+	cout << "Last element is being removed from the array.\n" << endl;
 }
 
 void Vector::resize()
 {
-	int* newArr = new int[_capacity * 2];
-	for (size_t i = 0; i < _size; i++)
+	int* newArr = new int[capacity * 2];
+	for (size_t i = 0; i < length; i++)
 	{
-		newArr[i] = _arr[i];
+		newArr[i] = arr[i];
 	}
 	//delete[] _arr;
-	_arr = newArr;
-	_capacity *= 2;
+	arr = newArr;
+	capacity *= 2;
 }
 
 
 void Vector::displayArr() const
 {
-	cout << "\nDisplaying Vector Indexes.\n" << endl;
+	cout << "Displaying Vector Indexes.\n" << endl;
 
-	for (int i = 0; i < _size; i++)
+	for (int i = 0; i < length; i++)
 	{
-		cout << i << " Elem: " << _arr[i] << endl;
+		cout << i << " Elem: " << arr[i] << "\n" << endl;
 	}
 }
 
 
 int main()
 {
-	Vector vector = Vector(0, {});
+
+	Vector vector;
 
 	vector.addElement(3);
 	vector.addElement(6);
 	vector.addElement(7);
-	vector.displayArr();
-	vector.removeElement();
-	vector.addElement(10);
+
+	cout << "Vector size : " << vector.getLength() << "\n" << endl;
+
 	vector.displayArr();
 
-	cout << "\nVector size : " << vector.getSize() << endl;
+	vector.removeElement();
+	vector.addElement(10);
+
+	vector.displayArr();
+
+	cout << "Vector size : " << vector.getLength() << "\n" << endl;
+
+	//Vector* vector = new Vector(5);
+
+	//vector->addElement(3);
+	//vector->addElement(6);
+	//vector->addElement(7);
+
+	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
+
+	//vector->displayArr();
+
+	//vector->removeElement();
+	//vector->addElement(10);
+	
+	//vector->displayArr();
+
+	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
 
 	return 0;
 }

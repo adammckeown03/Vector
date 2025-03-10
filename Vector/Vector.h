@@ -4,15 +4,15 @@
 class Vector
 {
 public:
-	Vector() {};
-	Vector(size_t size, int* arr);
+	Vector();
+	Vector(size_t size);
 	~Vector();
 
 	void addElement(int num);
 	void removeElement();
 
 	void resize();
-	int getSize() const { return _size; }
+	int getLength() const { return length; }
 
 	void displayArr() const;
 
@@ -22,9 +22,9 @@ protected:
 
 
 private:
-	size_t _size;
-	size_t _capacity;
-	int* _arr = nullptr;
+	size_t length;
+	size_t capacity;
+	int* arr;
 };
 
 #endif
