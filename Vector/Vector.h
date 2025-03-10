@@ -26,7 +26,9 @@ public:
 
 	// Resizes the vector
 	void resize();
-	int getLength() const { return length; }
+	
+	// Geter for length of array
+	size_t getLength() const { return length; }
 
 	// Display the elements of the vector
 	void displayArr() const;
@@ -40,20 +42,14 @@ public:
 	// Move Assignment
 	Vector& operator=(Vector&& other) noexcept;
 
-	// Function to take vector as an argument
-	void useVector(Vector v);
-
-	// Function to return a vector
-	Vector createVector();
-
 protected:
 
 private:
-	size_t length;
-	size_t capacity;
-	int* arr;
+	int* arr;				// Pointer to dynamic array		
+	size_t capacity;		// Total allocated size
+	size_t length;			// Number of elements in vector
 
-	static int objectCount;
+	static int objectCount;	// Static member to track object instances
 };
 
 #endif

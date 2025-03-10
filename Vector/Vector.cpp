@@ -85,7 +85,7 @@ void Vector::resize()
 // Display the elements of the vector
 void Vector::displayArr() const
 {
-	cout << "Displaying Vector Indexes.\n" << endl;
+	cout << "\nDisplaying Vector Indexes.\n" << endl;
 
 	for (int i = 0; i < length; i++)
 	{
@@ -144,20 +144,20 @@ Vector& Vector::operator=(Vector&& other) noexcept
 int Vector::objectCount = 0;
 
 // Function to take vector as an argument
-void Vector::useVector(Vector v)
+void useVector(Vector v)
 {
 	v.addElement(20);
 	cout << "Function received vector of size: " << v.getLength() << "\n" << endl;
+	v.displayArr();
 }
 
 // Function to return a vector
-Vector Vector::createVector()
+Vector createVector()
 {
 	Vector v;
 	v.addElement(99);
 	return v;
 }
-
 
 int main()
 {
@@ -166,64 +166,56 @@ int main()
 	v1.addElement(3);
 	v1.addElement(6);
 	v1.displayArr();
-	cout << "V1 size : " << v1.getLength() << "\n" << endl;
+	cout << "v1 size : " << v1.getLength() << "\n" << endl;
 
 	cout << "\nCreating v2 object on heap\n" << endl;
 	Vector* v2 = new Vector(5);
 	v2->addElement(9);
 	v2->displayArr();
-	cout << "V2 size : " << v2->getLength() << "\n" << endl;
+	cout << "v2 size : " << v2->getLength() << "\n" << endl;
 	delete v2;
 
-	cout << "\nPassing Vector to function\n" << endl;
-	v1.useVector(v1);
-	v1.displayArr();
+	cout << "\nPassing Vector v1 to function\n" << endl;
+	useVector(v1);
 
-	cout << "\nReturning Vector from function\n" << endl;
-	Vector v3 = v3.createVector();
+	cout << "\nReturning Vector v3 from function\n" << endl;
+	Vector v3 = createVector();
 	v3.displayArr();
-	cout << "V3 size : " << v3.getLength() << "\n" << endl;
+	cout << "V4 size : " << v3.getLength() << "\n" << endl;
 
-	cout << "\nUsing Vector in a loop\n" << endl;
+	cout << "\nUsing Vector v1 in a loop\n" << endl;
 	for (int i = 0; i < 5; i++)
 	{
 		v1.addElement(i * 10);
 	}
 	v1.displayArr();
-	cout << "Final size of V1 : " << v1.getLength() << "\n" << endl;
+	cout << "Final size of v1 : " << v1.getLength() << "\n" << endl;
 
 	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
 
-	//v3.displayArr();
-	//3.addElement(14);
+	cout << "\nTesting Copy Constructor: v4 = v1\n" << endl;
+	Vector v4 = v1;
+	v4.displayArr();
 
-	//v3.displayArr();
+	cout << "\nTesting Copy Assignment: v5 = v1\n";
+	Vector v5;
+	v5 = v1;
+	v5.displayArr();
 
-	//v2.displayArr();
+	cout << "\nTesting Move Constructor: v6 move(v1)\n";
+	Vector v6 = move(v1);
+	v6.displayArr();
+	cout << "\nTesting succesful move\n" << endl;
+	v1.displayArr();
 
-	//Vector* vector = new Vector(5);
+	cout << "\nTesting Move Assignment Operator: v7 move(v3)\n";
+	Vector v7;
+	v7 = move(v3);
+	v7.displayArr();
+	cout << "\nTesting succesful move\n" << endl;
+	v3.displayArr();
 
-	//vector->addElement(3);
-	//vector->addElement(6);
-	//vector->addElement(7);
-
-	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
-
-	//vector->displayArr();
-
-	//vector->removeElement();
-	//vector->addElement(10);
-	
-	//vector->displayArr();
-
-	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
-
-	//Vector v4 = move(v1);
-	//v4.displayArr();
-
-	//Vector v5;
-	//v5 = move(v3);
-	//v5.displayArr();
+	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
 
 	return 0;
 }
