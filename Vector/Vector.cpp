@@ -1,12 +1,12 @@
 #include "Vector.h"
 #include <iostream>
-#include <cstdlib>
 using namespace std;
 
-Vector::Vector(int size, int* arr)
+Vector::Vector(size_t size, int* arr)
 {
 	_size = size;
 	_arr = new int[size];
+	_capacity = sizeof(_arr);
 }
 
 Vector::~Vector()
@@ -16,45 +16,33 @@ Vector::~Vector()
 
 void Vector::addElement(int num)
 {
-	int* newArr = new int[_size + 1];
-
-		for (int i = 0; i < _size; i++)
-		{
-			newArr[i] = _arr[i];
-		}
-
+	if (_size == _capacity)
+	{
+		resize();
+	}
 	cout << "\n" << num << " is being added to the array." << endl;
-	newArr[_size] = num;
-	//delete[] _arr;
-	_arr = newArr;
-	_size++;
+	_arr[_size++] = num;
 }
 
 void Vector::removeElement()
 {
-	int* newArr = new int[_size - 1];
+	if (_size > 0)
+	{
+		_size--;
+	}
+	cout << "\nLast element is being removed from the array." << endl;
+}
 
-	for (int i = 0; i < _size; i++)
+void Vector::resize()
+{
+	int* newArr = new int[_capacity * 2];
+	for (size_t i = 0; i < _size; i++)
 	{
 		newArr[i] = _arr[i];
 	}
-
-	cout << "\nLast element is being removed from the array." << endl;
 	//delete[] _arr;
 	_arr = newArr;
-	_size--;
-}
-
-void Vector::setSize(int size)
-{
-	if (size != _size)
-	{
-		throw invalid_argument("Size cannot be smaller than size of array.");
-	}
-	else
-	{
-		_size = size;
-	}
+	_capacity *= 2;
 }
 
 
@@ -71,7 +59,7 @@ void Vector::displayArr() const
 
 int main()
 {
-	Vector vector;
+	Vector vector = Vector(0, {});
 
 	vector.addElement(3);
 	vector.addElement(6);
@@ -81,9 +69,6 @@ int main()
 	vector.addElement(10);
 	vector.displayArr();
 
-	cout << "\nVector size : " << vector.getSize() << endl;
-
-	vector.setSize(4);
 	cout << "\nVector size : " << vector.getSize() << endl;
 
 	return 0;

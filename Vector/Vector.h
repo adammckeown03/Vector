@@ -5,13 +5,13 @@ class Vector
 {
 public:
 	Vector() {};
-	Vector(int size, int* arr);
+	Vector(size_t size, int* arr);
 	~Vector();
 
 	void addElement(int num);
 	void removeElement();
 
-	void setSize(int size);
+	void resize();
 	int getSize() const { return _size; }
 
 	void displayArr() const;
@@ -22,7 +22,8 @@ protected:
 
 
 private:
-	int _size = 0;
+	size_t _size;
+	size_t _capacity;
 	int* _arr = nullptr;
 };
 
