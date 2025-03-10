@@ -31,6 +31,7 @@ public:
 	// Display the elements of the vector
 	void displayArr() const;
 
+	// Getter for objectCount
 	static int getObjectCount() { return objectCount; }
 
 	// Copy Assignment
@@ -38,6 +39,12 @@ public:
 
 	// Move Assignment
 	Vector& operator=(Vector&& other) noexcept;
+
+	// Function to take vector as an argument
+	void useVector(Vector v);
+
+	// Function to return a vector
+	Vector createVector();
 
 protected:
 

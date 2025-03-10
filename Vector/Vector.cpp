@@ -19,6 +19,7 @@ Vector::Vector(size_t size) : arr(new int[size]), capacity(size), length(0)
 //Copy Constructor
 Vector::Vector(const Vector& other) : arr(new int[other.capacity]), capacity(other.capacity), length(other.length)
 {
+	// Looping over array elements for copying
 	for (size_t i = 0; i < length; i++)
 	{
 		arr[i] = other.arr[i];
@@ -30,6 +31,7 @@ Vector::Vector(const Vector& other) : arr(new int[other.capacity]), capacity(oth
 // Move Constructor
 Vector::Vector(Vector&& other) noexcept : arr(other.arr), capacity(other.capacity), length(other.length)
 {
+	// Setting to safe state for the move 
 	other.arr = nullptr;
 	other.capacity = 0;
 	other.length = 0;
@@ -41,6 +43,7 @@ Vector::Vector(Vector&& other) noexcept : arr(other.arr), capacity(other.capacit
 Vector::~Vector()
 {
 	cout << "Vector object is being deleted.\n" << endl;
+	objectCount--;
 }
 
 // Add to end of Vector
@@ -48,9 +51,10 @@ void Vector::addElement(int num)
 {
 	if (length == capacity)
 	{
+		// Function creates memory for elem and adds it to array
 		resize();
 	}
-	cout << num << " is being added to the array.\n" << endl;
+	cout << num << " is being added to the end of the array.\n" << endl;
 	arr[length++] = num;
 }
 
@@ -67,6 +71,7 @@ void Vector::removeElement()
 // Resizes the vector
 void Vector::resize()
 {
+	// Creates new temp array with additional memory to pass back to the original
 	int* newArr = new int[capacity * 2];
 	for (size_t i = 0; i < length; i++)
 	{
@@ -88,36 +93,45 @@ void Vector::displayArr() const
 	}
 }
 
-int Vector::objectCount = 0;
-
 // Copy Assignment
 Vector& Vector::operator=(const Vector& other)
 {
+	// Prevent self assignment
 	if (&other != this)
 	{
 		delete[] arr;
+		// Copy the resources from the source object
 		arr = new int[other.capacity];
 		capacity = other.capacity;
 		length = other.length;
+
+		// Copy each element from the source object's array
+		// to this objects array
 		for (size_t i = 0; i < length; i++)
 		{
 			arr[i] = other.arr[i];
 		}
 	}
 	cout << "Copy Assignment Invoked.\n" << endl;
+	// Return the current object by reference to allow chained assignments
 	return *this;
 }
 
 // Move Assignment
 Vector& Vector::operator=(Vector&& other) noexcept
 {
+	// Prevent self assignment by checking address don't match
 	if (&other != this)
 	{
+		// Free current objects resources
 		delete[] arr;
+		// Take the resources from 'other' and transfer
 		arr = other.arr;
 		capacity = other.capacity;
 		length = other.length;
 
+		// Set 'other' resources to safe sate
+		// So Destructor won't free moved resources
 		other.arr = nullptr;
 		other.capacity = 0;
 		other.length = 0;
@@ -126,37 +140,62 @@ Vector& Vector::operator=(Vector&& other) noexcept
 	return *this;
 }
 
+// Object count variable
+int Vector::objectCount = 0;
+
+// Function to take vector as an argument
+void Vector::useVector(Vector v)
+{
+	v.addElement(20);
+	cout << "Function received vector of size: " << v.getLength() << "\n" << endl;
+}
+
+// Function to return a vector
+Vector Vector::createVector()
+{
+	Vector v;
+	v.addElement(99);
+	return v;
+}
+
+
 int main()
 {
-
+	cout << "Creating v1 object on stack\n" << endl;
 	Vector v1;
-
 	v1.addElement(3);
 	v1.addElement(6);
-	v1.addElement(7);
+	v1.displayArr();
+	cout << "V1 size : " << v1.getLength() << "\n" << endl;
 
-	//cout << "Vector size : " << v1.getLength() << "\n" << endl;
+	cout << "\nCreating v2 object on heap\n" << endl;
+	Vector* v2 = new Vector(5);
+	v2->addElement(9);
+	v2->displayArr();
+	cout << "V2 size : " << v2->getLength() << "\n" << endl;
+	delete v2;
 
+	cout << "\nPassing Vector to function\n" << endl;
+	v1.useVector(v1);
 	v1.displayArr();
 
-	v1.removeElement();
-	v1.addElement(10);
+	cout << "\nReturning Vector from function\n" << endl;
+	Vector v3 = v3.createVector();
+	v3.displayArr();
+	cout << "V3 size : " << v3.getLength() << "\n" << endl;
 
-	//v1.displayArr();
+	cout << "\nUsing Vector in a loop\n" << endl;
+	for (int i = 0; i < 5; i++)
+	{
+		v1.addElement(i * 10);
+	}
+	v1.displayArr();
+	cout << "Final size of V1 : " << v1.getLength() << "\n" << endl;
 
-	//cout << "Vector size : " << v1.getLength() << "\n" << endl;
-	//cout << "Object count: " << v1.getObjectCount() << "\n" << endl;
-
-	Vector v2 = v1;
-
-	v2.addElement(12);
-	//v2.displayArr();
-
-	Vector v3;
-	v3 = v2;
+	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
 
 	//v3.displayArr();
-	v3.addElement(14);
+	//3.addElement(14);
 
 	//v3.displayArr();
 
@@ -179,12 +218,12 @@ int main()
 
 	//cout << "Vector size : " << vector->getLength() << "\n" << endl;
 
-	Vector v4 = move(v1);
-	v4.displayArr();
+	//Vector v4 = move(v1);
+	//v4.displayArr();
 
-	Vector v5;
-	v5 = move(v3);
-	v5.displayArr();
+	//Vector v5;
+	//v5 = move(v3);
+	//v5.displayArr();
 
 	return 0;
 }
