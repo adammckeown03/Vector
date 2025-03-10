@@ -1,5 +1,5 @@
-#ifndef STACK_H
-#define STACK_H
+#ifndef VECTOR_H
+#define VECTOR_H
 
 class Vector
 {
