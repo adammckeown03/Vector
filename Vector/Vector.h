@@ -53,7 +53,7 @@ private:
 };
 
 // Function to take vector as an argument
-void useVector(Vector v);
+void useVector(const Vector &v);
 
 // Function to return a vector
 Vector createVector();

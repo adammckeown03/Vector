@@ -18,13 +18,13 @@ int main()
 	cout << "v2 size : " << v2->getLength() << "\n" << endl;
 	delete v2;
 
-	cout << "\nPassing Vector v1 to function\n" << endl;
+	cout << "\nPassing Vector v1 to function by reference\n" << endl;
 	useVector(v1);
 
 	cout << "\nReturning Vector v3 from function\n" << endl;
 	Vector v3 = createVector();
 	v3.displayArr();
-	cout << "V4 size : " << v3.getLength() << "\n" << endl;
+	cout << "V3 size : " << v3.getLength() << "\n" << endl;
 
 	cout << "\nUsing Vector v1 in a loop\n" << endl;
 	for (int i = 0; i < 5; i++)
@@ -32,7 +32,7 @@ int main()
 		v1.addElement(i * 10);
 	}
 	v1.displayArr();
-	cout << "Final size of v1 : " << v1.getLength() << "\n" << endl;
+	cout << "Size of v1 : " << v1.getLength() << "\n" << endl;
 
 	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
 

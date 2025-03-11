@@ -2,6 +2,9 @@
 #include <iostream>
 using namespace std;
 
+// Object count variable
+int Vector::objectCount = 0;
+
 // Default Constructor
 Vector::Vector() : arr(new int[1]), capacity(1), length(0)
 {
@@ -140,15 +143,11 @@ Vector& Vector::operator=(Vector&& other) noexcept
 	return *this;
 }
 
-// Object count variable
-int Vector::objectCount = 0;
-
 // Function to take vector as an argument
-void useVector(Vector v)
+void useVector(const Vector &v)
 {
-	v.addElement(20);
-	cout << "Function received vector of size: " << v.getLength() << "\n" << endl;
 	v.displayArr();
+	cout << "Function received vector of size: " << v.getLength() << "\n" << endl;
 }
 
 // Function to return a vector
