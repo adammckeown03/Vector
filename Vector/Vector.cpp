@@ -1,99 +1,49 @@
-#include "Vector.h"
 #include <iostream>
+
+#include "Vector.h"
+
 using namespace std;
 
 // Object count variable
 int Vector::objectCount = 0;
 
 // Default Constructor
-Vector::Vector() : arr(new int[1]), capacity(1), length(0)
+Vector::Vector() : _arr(new int[1]), _capacity(1), _length(0)
 {
 	objectCount++;
 	cout << "Default constructor called.\n" << endl;
 }
 
 // Paramaterised Constructor
-Vector::Vector(size_t size) : arr(new int[size]), capacity(size), length(0)
+Vector::Vector(size_t size) : _arr(new int[size]), _capacity(size), _length(0)
 {
 	objectCount++;
 	cout << "Paramaterised constructor called.\n" << endl;
 }
 
-//Copy Constructor
-Vector::Vector(const Vector& other) : arr(new int[other.capacity]), capacity(other.capacity), length(other.length)
+// Copy Constructor
+// Constant reference to another object to create a new instance that is a duplicate
+Vector::Vector(const Vector& other) : _arr(new int[other._capacity]), _capacity(other._capacity), _length(other._length)
 {
 	// Looping over array elements for copying
-	for (size_t i = 0; i < length; i++)
+	for (size_t i = 0; i < _length; i++)
 	{
-		arr[i] = other.arr[i];
+		_arr[i] = other._arr[i];
 	}
 	objectCount++;
 	cout << "Copy constructor called.\n" << endl;
 }
 
 // Move Constructor
-Vector::Vector(Vector&& other) noexcept : arr(other.arr), capacity(other.capacity), length(other.length)
+// && -> rvalue: shows it is temporary
+Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._capacity), _length(other._length)
 {
 	// Setting to safe state for the move 
-	other.arr = nullptr;
-	other.capacity = 0;
-	other.length = 0;
+	other._arr = nullptr;
+	other._capacity = 0;
+	other._length = 0;
 	objectCount++;
 	cout << "Move Constructor Called.\n" << endl;
-}
-
-// Destructor
-Vector::~Vector()
-{
-	cout << "Vector object is being deleted.\n" << endl;
-	objectCount--;
-}
-
-// Add to end of Vector
-void Vector::addElement(int num)
-{
-	if (length == capacity)
-	{
-		// Function creates memory for elem and adds it to array
-		resize();
-	}
-	cout << num << " is being added to the end of the array.\n" << endl;
-	arr[length++] = num;
-}
-
-// Remove from end of Vector
-void Vector::removeElement()
-{
-	if (length > 0)
-	{
-		length--;
-	}
-	cout << "Last element is being removed from the array.\n" << endl;
-}
-
-// Resizes the vector
-void Vector::resize()
-{
-	// Creates new temp array with additional memory to pass back to the original
-	int* newArr = new int[capacity * 2];
-	for (size_t i = 0; i < length; i++)
-	{
-		newArr[i] = arr[i];
-	}
-	delete[] arr;
-	arr = newArr;
-	capacity *= 2;
-}
-
-// Display the elements of the vector
-void Vector::displayArr() const
-{
-	cout << "\nDisplaying Vector Indexes.\n" << endl;
-
-	for (int i = 0; i < length; i++)
-	{
-		cout << i << " Elem: " << arr[i] << "\n" << endl;
-	}
 }
 
 // Copy Assignment
@@ -102,17 +52,17 @@ Vector& Vector::operator=(const Vector& other)
 	// Prevent self assignment
 	if (&other != this)
 	{
-		delete[] arr;
+		delete[] _arr;
 		// Copy the resources from the source object
-		arr = new int[other.capacity];
-		capacity = other.capacity;
-		length = other.length;
+		_arr = new int[other._capacity];
+		_capacity = other._capacity;
+		_length = other._length;
 
 		// Copy each element from the source object's array
 		// to this objects array
-		for (size_t i = 0; i < length; i++)
+		for (size_t i = 0; i < _length; i++)
 		{
-			arr[i] = other.arr[i];
+			_arr[i] = other._arr[i];
 		}
 	}
 	cout << "Copy Assignment Invoked.\n" << endl;
@@ -127,20 +77,76 @@ Vector& Vector::operator=(Vector&& other) noexcept
 	if (&other != this)
 	{
 		// Free current objects resources
-		delete[] arr;
+		delete[] _arr;
 		// Take the resources from 'other' and transfer
-		arr = other.arr;
-		capacity = other.capacity;
-		length = other.length;
+		_arr = other._arr;
+		_capacity = other._capacity;
+		_length = other._length;
 
 		// Set 'other' resources to safe sate
 		// So Destructor won't free moved resources
-		other.arr = nullptr;
-		other.capacity = 0;
-		other.length = 0;
+		other._arr = nullptr;
+		other._capacity = 0;
+		other._length = 0;
 	}
 	cout << "Move Assignment Invoked.\n" << endl;
 	return *this;
+}
+
+// Destructor
+Vector::~Vector()
+{
+	delete[] _arr;
+	objectCount--;
+	cout << "Vector object is being deleted.\n" << endl;
+}
+
+// Add to end of Vector
+void Vector::addElement(int num)
+{
+	if (_length == _capacity)
+	{
+		// Function creates memory for elem and adds it to array
+		resize();
+	}
+	cout << num << " is being added to the end of the array.\n" << endl;
+	_arr[_length++] = num;
+}
+
+// Remove from end of Vector
+void Vector::removeElement()
+{
+	if (_length > 0)
+	{
+		_length--;
+	}
+	cout << "Last element is being removed from the array.\n" << endl;
+}
+
+// Resizes the vector
+void Vector::resize()
+{
+	// Creates new temp array with additional memory to pass back to the original
+	int* newArr = new int[_capacity * 2];
+	for (size_t i = 0; i < _length; i++)
+	{
+		newArr[i] = _arr[i];
+	}
+
+	delete[] _arr;
+	_arr = newArr;
+	_capacity *= 2;
+}
+
+// Display the elements of the vector
+void Vector::displayArr() const
+{
+	cout << "\nDisplaying Vector Indexes.\n" << endl;
+
+	for (int i = 0; i < _length; i++)
+	{
+		cout << i << " Elem: " << _arr[i] << "\n" << endl;
+	}
 }
 
 // Function to take vector as an argument
