@@ -1,6 +1,7 @@
 #include <iostream>
 
 #include "Vector.h"
+#include "Logger.h"
 
 using namespace std;
 
@@ -8,30 +9,34 @@ using namespace std;
 int Vector::objectCount = 0;
 
 // Default Constructor
-Vector::Vector() : _arr(new int[1]), _capacity(1), _length(0)
+Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
 	objectCount++;
-	cout << "Default constructor called.\n" << endl;
+	Logger::log("Vector/DefaultConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
 }
 
 // Paramaterised Constructor
-Vector::Vector(size_t size) : _arr(new int[size]), _capacity(size), _length(0)
+Vector::Vector(size_t size) : _capacity(size), _length(0)
 {
+	_arr = new int[size];
+
 	objectCount++;
-	cout << "Paramaterised constructor called.\n" << endl;
+	Logger::log("Vector/ParamaterisedConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
 }
 
 // Copy Constructor
 // Constant reference to another object to create a new instance that is a duplicate
-Vector::Vector(const Vector& other) : _arr(new int[other._capacity]), _capacity(other._capacity), _length(other._length)
+Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other._length)
 {
+	_arr = new int[other._capacity];
+
 	// Looping over array elements for copying
 	for (size_t i = 0; i < _length; i++)
 	{
 		_arr[i] = other._arr[i];
 	}
 	objectCount++;
-	cout << "Copy constructor called.\n" << endl;
+	Logger::log("Vector/CopyConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
 }
 
 // Move Constructor
@@ -43,7 +48,7 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
 	other._capacity = 0;
 	other._length = 0;
 	objectCount++;
-	cout << "Move Constructor Called.\n" << endl;
+	Logger::log("Vector/MoveConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
 }
 
 // Copy Assignment
@@ -52,6 +57,8 @@ Vector& Vector::operator=(const Vector& other)
 	// Prevent self assignment
 	if (&other != this)
 	{
+		Logger::log("Vector/CopyAssignment", "started", "Source capacity: " + to_string(other._capacity));
+
 		delete[] _arr;
 		// Copy the resources from the source object
 		_arr = new int[other._capacity];
@@ -64,8 +71,9 @@ Vector& Vector::operator=(const Vector& other)
 		{
 			_arr[i] = other._arr[i];
 		}
+
+		Logger::log("Vector/CopyAssignment", "performed", "Finished copy assignment. New capacity: " + to_string(_capacity));
 	}
-	cout << "Copy Assignment Invoked.\n" << endl;
 	// Return the current object by reference to allow chained assignments
 	return *this;
 }
@@ -76,6 +84,8 @@ Vector& Vector::operator=(Vector&& other) noexcept
 	// Prevent self assignment by checking address don't match
 	if (&other != this)
 	{
+		Logger::log("Vector/MoveAssignment", "started", "Source capacity: " + to_string(other._capacity));
+
 		// Free current objects resources
 		delete[] _arr;
 		// Take the resources from 'other' and transfer
@@ -88,8 +98,9 @@ Vector& Vector::operator=(Vector&& other) noexcept
 		other._arr = nullptr;
 		other._capacity = 0;
 		other._length = 0;
+
+		Logger::log("Vector/MoveAssignment", "performed", "Finished copy assignment. New capacity: " + to_string(_capacity));
 	}
-	cout << "Move Assignment Invoked.\n" << endl;
 	return *this;
 }
 
@@ -98,7 +109,7 @@ Vector::~Vector()
 {
 	delete[] _arr;
 	objectCount--;
-	cout << "Vector object is being deleted.\n" << endl;
+	Logger::log("Vector/Destructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
 }
 
 // Add to end of Vector
@@ -106,11 +117,14 @@ void Vector::addElement(int num)
 {
 	if (_length == _capacity)
 	{
+		Logger::log("Vector/addElement", "performed", "Capacity reached. Current capacity: " + to_string(_capacity));
+
 		// Function creates memory for elem and adds it to array
 		resize();
 	}
-	cout << num << " is being added to the end of the array.\n" << endl;
 	_arr[_length++] = num;
+
+	Logger::log("Vector/addElement", "performed", "Element added. New length: " + to_string(_length));
 }
 
 // Remove from end of Vector
@@ -118,14 +132,18 @@ void Vector::removeElement()
 {
 	if (_length > 0)
 	{
+		Logger::log("Vector/removeElement", "performed", "Length valid for removing. Current length: " + to_string(_length));
+
 		_length--;
 	}
-	cout << "Last element is being removed from the array.\n" << endl;
+	Logger::log("Vector/removeElement", "performed", "Element removed. New length: " + to_string(_length));
 }
 
 // Resizes the vector
 void Vector::resize()
 {
+	Logger::log("Vector/Resize", "performed", "Reallocating array memory. capacity: " + to_string(_capacity));
+
 	// Creates new temp array with additional memory to pass back to the original
 	int* newArr = new int[_capacity * 2];
 	for (size_t i = 0; i < _length; i++)
@@ -136,30 +154,6 @@ void Vector::resize()
 	delete[] _arr;
 	_arr = newArr;
 	_capacity *= 2;
-}
 
-// Display the elements of the vector
-void Vector::displayArr() const
-{
-	cout << "\nDisplaying Vector Indexes.\n" << endl;
-
-	for (int i = 0; i < _length; i++)
-	{
-		cout << i << " Elem: " << _arr[i] << "\n" << endl;
-	}
-}
-
-// Function to take vector as an argument
-void useVector(const Vector &v)
-{
-	v.displayArr();
-	cout << "Function received vector of size: " << v.getLength() << "\n" << endl;
-}
-
-// Function to return a vector
-Vector createVector()
-{
-	Vector v;
-	v.addElement(99);
-	return v;
+	Logger::log("Vector/Resize", "performed", "Reallocation complete. New capacity: " + to_string(_capacity));
 }

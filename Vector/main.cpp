@@ -1,66 +1,71 @@
 #include <iostream>
 
 #include "Vector.h"
+#include "VectorUtils.h"
+#include "Logger.h"
 
 using namespace std;
 
 int main()
 {
-	cout << "Creating v1 object on stack\n" << endl;
-	Vector v1;
-	v1.addElement(3);
-	v1.addElement(6);
-	v1.displayArr();
-	cout << "v1 size : " << v1.getLength() << "\n" << endl;
+    VectorUtils utils;
 
-	cout << "\nCreating v2 object on heap\n" << endl;
-	Vector* v2 = new Vector(5);
-	v2->addElement(9);
-	v2->displayArr();
-	cout << "v2 size : " << v2->getLength() << "\n" << endl;
-	delete v2;
+    Logger::log("Main/StackVectorCreation", "performed", "Creating v1 object on stack");
+    Vector v1;
+    v1.addElement(3);
+    v1.addElement(6);
+    utils.displayArr(v1);
+    Logger::log("Main/VectorInfo", "performed", "v1 size: " + to_string(v1.getLength()));
 
-	cout << "\nPassing Vector v1 to function by reference\n" << endl;
-	useVector(v1);
+    Logger::log("Main/HeapVectorCreation", "performed", "Creating v2 object on heap");
+    Vector* v2 = new Vector(5);
+    v2->addElement(9);
+    utils.displayArr(*v2);
+    Logger::log("Main/VectorInfo", "performed", "v2 size: " + to_string(v2->getLength()));
+    delete v2;
 
-	cout << "\nReturning Vector v3 from function\n" << endl;
-	Vector v3 = createVector();
-	v3.displayArr();
-	cout << "V3 size : " << v3.getLength() << "\n" << endl;
+    Logger::log("Main/UseVector", "performed", "Passing Vector v1 to function by reference");
+    utils.useVector(v1);
 
-	cout << "\nUsing Vector v1 in a loop\n" << endl;
-	for (int i = 0; i < 5; i++)
-	{
-		v1.addElement(i * 10);
-	}
-	v1.displayArr();
-	cout << "Size of v1 : " << v1.getLength() << "\n" << endl;
+    Logger::log("Main/CreateVector", "performed", "Returning Vector v3 from function");
+    Vector* v3 = utils.createVector();
+    utils.displayArr(*v3);
+    Logger::log("Main/VectorInfo", "performed", "V3 size: " + to_string(v3->getLength()));
+    delete v3;
 
-	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
+    Logger::log("Main/LoopUsage", "performed", "Using Vector v1 in a loop");
+    for (int i = 0; i < 5; i++)
+    {
+        v1.addElement(i * 10);
+    }
+    utils.displayArr(v1);
+    Logger::log("Main/VectorInfo", "performed", "Size of v1: " + to_string(v1.getLength()));
 
-	cout << "\nTesting Copy Constructor: v4 = v1\n" << endl;
-	Vector v4 = v1;
-	v4.displayArr();
+    Logger::log("Main/TotalObjects", "performed", "Total Vector objects in memory: " + to_string(Vector::getObjectCount()));
 
-	cout << "\nTesting Copy Assignment: v5 = v1\n";
-	Vector v5;
-	v5 = v1;
-	v5.displayArr();
+    Logger::log("Main/CopyConstructor", "performed", "Testing Copy Constructor: v4 = v1");
+    Vector v4 = v1;
+    utils.displayArr(v4);
 
-	cout << "\nTesting Move Constructor: v6 move(v1)\n";
-	Vector v6 = move(v1);
-	v6.displayArr();
-	cout << "\nTesting succesful move\n" << endl;
-	v1.displayArr();
+    Logger::log("Main/CopyAssignment", "performed", "Testing Copy Assignment: v5 = v1");
+    Vector v5;
+    v5 = v1;
+    utils.displayArr(v5);
 
-	cout << "\nTesting Move Assignment Operator: v7 move(v3)\n";
-	Vector v7;
-	v7 = move(v3);
-	v7.displayArr();
-	cout << "\nTesting succesful move\n" << endl;
-	v3.displayArr();
+    Logger::log("Main/MoveConstructor", "performed", "Testing Move Constructor: v6 = move(v1)");
+    Vector v6 = move(v1);
+    utils.displayArr(v6);
+    Logger::log("Main/MoveConstructor", "performed", "Testing successful move");
+    utils.displayArr(v1);
 
-	cout << "\nTotal Vector objects in memory: " << Vector::getObjectCount() << "\n" << endl;
+    Logger::log("Main/MoveAssignment", "performed", "Testing Move Assignment Operator: v7 = move(v3)");
+    Vector v7;
+    v7 = move(v6);
+    utils.displayArr(v7);
+    Logger::log("Main/MoveAssignment", "performed", "Testing successful move");
+    utils.displayArr(v6);
 
-	return 0;
+    Logger::log("Main/TotalObjects", "performed", "Total Vector objects in memory: " + to_string(Vector::getObjectCount()));
+
+    return 0;
 }
