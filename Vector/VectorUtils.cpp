@@ -20,7 +20,7 @@ void VectorUtils::displayArr(const Vector& v)
 // Processes a vector by displaying it and printing its size.
 void VectorUtils::useVector(const Vector& v) 
 {
-    cout << "Passing Vector to Function by reference\n" << endl;
+    cout << "\nPassing Vector to Function by reference\n" << endl;
     Logger::log("VectorUtils/useVector", "performed", "Function received vector of size: " + to_string(v.getLength()));
 
     displayArr(v);

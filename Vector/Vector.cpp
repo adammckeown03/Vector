@@ -13,7 +13,7 @@ Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
 	objectCount++;
 
-	cout << "Default Constructor Called\n" << endl;
+	cout << "\nDefault Constructor Called\n" << endl;
 	Logger::log("Vector/DefaultConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
@@ -24,7 +24,7 @@ Vector::Vector(size_t size) : _capacity(size), _length(0)
 
 	objectCount++;
 
-	cout << "Paramterised Constructor Called\n" << endl;
+	cout << "\nParamterised Constructor Called\n" << endl;
 	Logger::log("Vector/ParamaterisedConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
@@ -41,7 +41,7 @@ Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other.
 	}
 	objectCount++;
 
-	cout << "Copy Constructor Called\n" << endl;
+	cout << "\nCopy Constructor Called\n" << endl;
 	Logger::log("Vector/CopyConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
@@ -55,7 +55,7 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
 	other._length = 0;
 	objectCount++;
 
-	cout << "Move Constructor Called\n" << endl;
+	cout << "\nMove Constructor Called\n" << endl;
 	Logger::log("Vector/MoveConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
