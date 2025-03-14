@@ -3,7 +3,8 @@
 
 #include "Vector.h"
 
-class VectorUtils {
+class VectorUtils 
+{
 public:
     void displayArr(const Vector& v);
 

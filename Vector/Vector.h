@@ -26,11 +26,11 @@ public:
 	int getElement(size_t index) const { return _arr[index]; }
 
 private:
-	int* _arr = nullptr;		// Pointer to dynamic array
-	size_t _capacity;			// Total allocated size
-	size_t _length;				// Number of elements in vector
+	int* _arr = nullptr;          // Pointer to dynamic array
+	size_t _capacity;             // Total allocated size
+	size_t _length;               // Number of elements in vector
 
-	static int objectCount;		// Static member to track object instances
+	static int objectCount;       // Static member to track object instances
 };
 
 #endif

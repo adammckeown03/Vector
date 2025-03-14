@@ -12,7 +12,9 @@ int Vector::objectCount = 0;
 Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
 	objectCount++;
-	Logger::log("Vector/DefaultConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
+
+	cout << "Default Constructor Called\n" << endl;
+	Logger::log("Vector/DefaultConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
 // Paramaterised Constructor
@@ -21,7 +23,9 @@ Vector::Vector(size_t size) : _capacity(size), _length(0)
 	_arr = new int[size];
 
 	objectCount++;
-	Logger::log("Vector/ParamaterisedConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
+
+	cout << "Paramterised Constructor Called\n" << endl;
+	Logger::log("Vector/ParamaterisedConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
 // Copy Constructor
@@ -36,7 +40,9 @@ Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other.
 		_arr[i] = other._arr[i];
 	}
 	objectCount++;
-	Logger::log("Vector/CopyConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
+
+	cout << "Copy Constructor Called\n" << endl;
+	Logger::log("Vector/CopyConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
 // Move Constructor
@@ -48,7 +54,9 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
 	other._capacity = 0;
 	other._length = 0;
 	objectCount++;
-	Logger::log("Vector/MoveConstructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
+
+	cout << "Move Constructor Called\n" << endl;
+	Logger::log("Vector/MoveConstructor", "called", "capacity: " + to_string(_capacity));
 }
 
 // Copy Assignment
@@ -71,7 +79,7 @@ Vector& Vector::operator=(const Vector& other)
 		{
 			_arr[i] = other._arr[i];
 		}
-
+		cout << "Copy Assignment Performed\n" << endl;
 		Logger::log("Vector/CopyAssignment", "performed", "Finished copy assignment. New capacity: " + to_string(_capacity));
 	}
 	// Return the current object by reference to allow chained assignments
@@ -99,6 +107,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
 		other._capacity = 0;
 		other._length = 0;
 
+		cout << "Move Assignment Performed\n" << endl;
 		Logger::log("Vector/MoveAssignment", "performed", "Finished copy assignment. New capacity: " + to_string(_capacity));
 	}
 	return *this;
@@ -109,7 +118,9 @@ Vector::~Vector()
 {
 	delete[] _arr;
 	objectCount--;
-	Logger::log("Vector/Destructor", "performed", "code: 0x00, capacity: " + to_string(_capacity));
+
+	cout << "Destructor Called\n" << endl;
+	Logger::log("Vector/Destructor", "called", "capacity: " + to_string(_capacity));
 }
 
 // Add to end of Vector
@@ -124,6 +135,7 @@ void Vector::addElement(int num)
 	}
 	_arr[_length++] = num;
 
+	cout << "Added " << num << " to the end of the vector" << endl;
 	Logger::log("Vector/addElement", "performed", "Element added. New length: " + to_string(_length));
 }
 
@@ -136,6 +148,7 @@ void Vector::removeElement()
 
 		_length--;
 	}
+	cout << "Removed last element from vector" << endl;
 	Logger::log("Vector/removeElement", "performed", "Element removed. New length: " + to_string(_length));
 }
 
@@ -155,5 +168,6 @@ void Vector::resize()
 	_arr = newArr;
 	_capacity *= 2;
 
+	cout << "\nVector resized\n" << endl;
 	Logger::log("Vector/Resize", "performed", "Reallocation complete. New capacity: " + to_string(_capacity));
 }
