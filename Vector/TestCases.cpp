@@ -177,4 +177,44 @@ namespace TestCases
         utils.displayArr(v);
         cout << "\n==============================================\n" << endl;
     }
+
+    // Test Case 10: Creating a vector with an invalid capacity (0)
+    void testCase10_InvalidCapacity()
+    {
+        cout << "===== Test Case 10: Invalid Capacity =====\n" << endl;
+        try
+        {
+            Logger::log("TestCase10/InvalidCapacity", "performed", "Attempting to create vector with capacity 0");
+            Vector v(0);
+        }
+        catch (const invalid_argument& e)
+        {
+            cout << "Caught exception: " << e.what() << endl;
+            Logger::log("TestCase10/InvalidCapacity", "error", "Caught exception: " + string(e.what()));
+        }
+        cout << "\n==============================================\n" << endl;
+    }
+
+    // Test Case 11: Removing an element from an empty vector
+    void testCase11_RemoveFromEmpty()
+    {
+        cout << "===== Test Case 11: Remove From Empty =====\n" << endl;
+        try
+        {
+            Logger::log("TestCase11/RemoveFromEmpty", "performed", "Attempting to remove element from an empty vector");
+            Vector v;
+
+            while (v.getLength() > 0)
+            {
+                v.removeElement();
+            }
+            v.removeElement();
+        }
+        catch (const underflow_error& e)
+        {
+            cout << "Caught exception: " << e.what() << endl;
+            Logger::log("TestCase11/RemoveFromEmpty", "error", "Caught exception: " + string(e.what()));
+        }
+        cout << "\n==============================================\n" << endl;
+    }
 }
