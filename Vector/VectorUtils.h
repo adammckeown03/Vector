@@ -3,14 +3,14 @@
 
 #include "Vector.h"
 
-class VectorUtils 
+class VectorUtils
 {
 public:
-    void displayArr(const Vector& v);
+	void displayArr(const Vector& v);
 
-    void useVector(const Vector& v);
+	void useVector(const Vector& v);
 
-    Vector* createVector();
+	Vector* createVector();
 };
 
 #endif
