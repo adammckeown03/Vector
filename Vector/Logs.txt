@@ -274,3 +274,2472 @@ Time: Wed Mar 19 11:15:23 2025, TestCase11/RemoveFromEmpty, error, Caught except
 
 
 Time: Wed Mar 19 11:15:23 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 11:33:16 2025, Logger/Constructor, initialised, Log file opened successfully
+
+----- Start of Log Block at Wed Mar 19 11:33:16 2025 -----
+
+
+Time: Wed Mar 19 11:33:16 2025, TestCase1/StackVectorCreation, performed, Creating v1 object on stack
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 4
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 11:33:16 2025, TestCase1/VectorInfo, performed, v1 size: 4
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase2/HeapVectorCreation, performed, Creating v2 object on heap
+
+Time: Wed Mar 19 11:33:16 2025, Vector/ParamaterisedConstructor, called, capacity: 5
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 4
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 11:33:16 2025, TestCase2/VectorInfo, performed, v2 size: 4
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 5
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, TestCase3/UseVector, performed, Passing vector to function by reference
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/useVector, performed, Function received vector of size: 3
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase4/CreateVector, performed, Returning vector from function
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/createVector, performed, Created vector with initial element 99
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 11:33:16 2025, TestCase4/VectorInfo, performed, v3 size: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase5/LoopUsage, performed, Using vector in a loop
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 4
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 5
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 11:33:16 2025, TestCase5/VectorInfo, performed, Size of v: 5
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase6/CopyConstructor, performed, Testing copy constructor: vCopy = original
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/CopyConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/removeElement, performed, Length valid for removing. Current length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/removeElement, performed, Element removed. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/removeElement, performed, Length valid for removing. Current length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/removeElement, performed, Element removed. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase7/CopyAssignment, performed, Testing copy assignment: vCopy = original
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/CopyAssignment, started, Source capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/CopyAssignment, performed, Finished copy assignment. New capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 3
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 4
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, TestCase8/MoveConstructor, performed, Testing move constructor: vMoved = move(v)
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/MoveConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 11:33:16 2025, TestCase8/MoveConstructor, performed, Testing successful move
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 0
+
+Time: Wed Mar 19 11:33:16 2025, TestCase9/MoveAssignment, performed, Testing move assignment: vTarget = move(v)
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 1
+
+Time: Wed Mar 19 11:33:16 2025, Vector/addElement, performed, Element added. New length: 2
+
+Time: Wed Mar 19 11:33:16 2025, Vector/DefaultConstructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/MoveAssignment, started, Source capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/MoveAssignment, performed, Finished move assignment. New capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 11:33:16 2025, TestCase9/MoveAssignment, performed, Testing successful move
+
+Time: Wed Mar 19 11:33:16 2025, VectorUtils/displayArr, performed, Displaying Vector Elements
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 7
+
+Time: Wed Mar 19 11:33:16 2025, Vector/Destructor, called, capacity: 0
+
+Time: Wed Mar 19 11:33:16 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+Time: Wed Mar 19 11:33:16 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+----- End of Log Block at Wed Mar 19 11:33:16 2025 -----
+
+
+Time: Wed Mar 19 11:33:16 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 12:18:12 2025, Logger/Constructor, initialised, Log file opened successfully
+
+----- Start of Log Block at Wed Mar 19 12:18:12 2025 -----
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase1/StackVectorCreation, performed, Creating v1 object on stack
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 12:18:12 2025, TestCase1/VectorInfo, performed, v1 size: 4
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase2/HeapVectorCreation, performed, Creating v2 object on heap
+
+Time: Wed Mar 19 12:18:12 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 12:18:12 2025, TestCase2/VectorInfo, performed, v2 size: 4
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, TestCase3/UseVector, performed, Passing vector to function by reference
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/useVector, performed, 
+Passing Vector to Function by reference
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase4/CreateVector, performed, Returning vector from function
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/createVector, performed, 
+Created instance of Vector using Function
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 12:18:12 2025, TestCase4/VectorInfo, performed, v3 size: 3
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase5/LoopUsage, performed, Using vector in a loop
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 12:18:12 2025, TestCase5/VectorInfo, performed, Size of v: 5
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase6/CopyConstructor, performed, Testing copy constructor: vCopy = original
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase7/CopyAssignment, performed, Testing copy assignment: vCopy = original
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 12:18:12 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase8/MoveConstructor, performed, Testing move constructor: vMoved = move(v)
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/MoveConstructor, called, 
+Move Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 12:18:12 2025, TestCase8/MoveConstructor, performed, Testing successful move
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase9/MoveAssignment, performed, Testing move assignment: vTarget = move(v)
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 12:18:12 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 12:18:12 2025, TestCase9/MoveAssignment, performed, Testing successful move
+
+Time: Wed Mar 19 12:18:12 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+Time: Wed Mar 19 12:18:12 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 12:18:12 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 12:18:12 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, Vector/Destructor, called, 
+Destructor Called
+
+
+Time: Wed Mar 19 12:18:12 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 12:18:12 2025 -----
+
+
+Time: Wed Mar 19 12:18:12 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 13:15:07 2025, Logger/Constructor, initialised, Log file opened successfully
+
+
+----- Start of Log Block at Wed Mar 19 13:15:07 2025 -----
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase1/StackVectorCreation, performed, ===== Test Case 1: Creating Vector on Stack =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 13:15:07 2025, TestCase1/VectorInfo, performed, 
+v1 size: 4
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase2/HeapVectorCreation, performed, ===== Test Case 2: Creating Vector on Heap =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 13:15:07 2025, TestCase2/VectorInfo, performed, 
+v2 size: 4
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase3/UseVector, started, ===== Test Case 3: Passing Vector to Function by reference =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, TestCase3/UseVector, performed: Passed vector to function by reference, 
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/useVector, performed, 
+Passing Vector to Function by reference
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase4/CreateVector, performed, ===== Test Case 4: Returning Vector from Function =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/createVector, performed, 
+Created instance of Vector using Function
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 13:15:07 2025, TestCase4/VectorInfo, performed, 
+v3 size: 3
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase5/LoopUsage, performed, ===== Test Case 5: Using Vector in a loop =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 13:15:07 2025, TestCase5/VectorInfo, performed, 
+Size of v: 5
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase6/CopyConstructor, performed, ===== Test Case 6: Using Copy Constructor (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase7/CopyAssignment, performed, ===== Test Case 7: Copy Assignment (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 13:15:07 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase8/MoveConstructor, performed, ===== Test Case 8: Using Move Constructor (vMoved = move(v)) =====
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/MoveConstructor, called, 
+Move Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 13:15:07 2025, TestCase8/MoveConstructor, performed, Testing successful move
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase9/MoveAssignment, performed, ===== Test Case 9: Move Assignment (vTarget = move(v)) =====
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 13:15:07 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 13:15:07 2025, TestCase9/MoveAssignment, performed, Testing successful move
+
+Time: Wed Mar 19 13:15:07 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase10/InvalidCapacity, started, ===== Test Case 10: Invalid Capacity =====
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+Time: Wed Mar 19 13:15:07 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 13:15:07 2025, TestCase11/RemoveFromEmpty, started, ===== Test Case 11: Remove From Empty =====
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 13:15:07 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:15:07 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 13:15:07 2025 -----
+
+
+Time: Wed Mar 19 13:15:07 2025, Logger/Destructor, closing, 
+Log file closing
+
+Time: Wed Mar 19 13:26:09 2025, Logger/Constructor, initialised, Log file opened successfully
+
+
+----- Start of Log Block at Wed Mar 19 13:26:09 2025 -----
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase1/StackVectorCreation, performed, ===== Test Case 1: Creating Vector on Stack =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 13:26:09 2025, TestCase1/VectorInfo, performed, 
+v1 size: 4
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase2/HeapVectorCreation, performed, ===== Test Case 2: Creating Vector on Heap =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 13:26:09 2025, TestCase2/VectorInfo, performed, 
+v2 size: 4
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase3/UseVector, started, ===== Test Case 3: Passing Vector to Function by reference =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, TestCase3/UseVector, performed: Passed vector to function by reference, 
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/useVector, performed, 
+Passing Vector to Function by reference
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase4/CreateVector, performed, ===== Test Case 4: Returning Vector from Function =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/createVector, performed, Created instance of Vector using Function
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 13:26:09 2025, TestCase4/VectorInfo, performed, 
+v3 size: 3
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase5/LoopUsage, performed, ===== Test Case 5: Using Vector in a loop =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 13:26:09 2025, TestCase5/VectorInfo, performed, 
+Size of v: 5
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase6/CopyConstructor, performed, ===== Test Case 6: Using Copy Constructor (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase7/CopyAssignment, performed, ===== Test Case 7: Copy Assignment (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 13:26:09 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase8/MoveConstructor, performed, ===== Test Case 8: Using Move Constructor (vMoved = move(v)) =====
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/MoveConstructor, called, Move Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 13:26:09 2025, TestCase8/MoveConstructor, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase9/MoveAssignment, performed, ===== Test Case 9: Move Assignment (vTarget = move(v)) =====
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 13:26:09 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 13:26:09 2025, TestCase9/MoveAssignment, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:26:09 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase10/InvalidCapacity, started, ===== Test Case 10: Invalid Capacity =====
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 13:26:09 2025, TestCase11/RemoveFromEmpty, started, ===== Test Case 11: Remove From Empty =====
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 13:26:09 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:09 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 13:26:09 2025 -----
+
+
+Time: Wed Mar 19 13:26:09 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 13:26:43 2025, Logger/Constructor, initialised, Log file opened successfully
+
+
+----- Start of Log Block at Wed Mar 19 13:26:43 2025 -----
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase1/StackVectorCreation, performed, ===== Test Case 1: Creating Vector on Stack =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 13:26:43 2025, TestCase1/VectorInfo, performed, 
+v1 size: 4
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase2/HeapVectorCreation, performed, ===== Test Case 2: Creating Vector on Heap =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 13:26:43 2025, TestCase2/VectorInfo, performed, 
+v2 size: 4
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase3/UseVector, started, ===== Test Case 3: Passing Vector to Function by reference =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, TestCase3/UseVector, performed: Passed vector to function by reference, 
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/useVector, performed, Passing Vector to Function by reference
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase4/CreateVector, performed, ===== Test Case 4: Returning Vector from Function =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/createVector, performed, Created instance of Vector using Function
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 13:26:43 2025, TestCase4/VectorInfo, performed, 
+v3 size: 3
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase5/LoopUsage, performed, ===== Test Case 5: Using Vector in a loop =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 13:26:43 2025, TestCase5/VectorInfo, performed, 
+Size of v: 5
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase6/CopyConstructor, performed, ===== Test Case 6: Using Copy Constructor (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase7/CopyAssignment, performed, ===== Test Case 7: Copy Assignment (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 13:26:43 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase8/MoveConstructor, performed, ===== Test Case 8: Using Move Constructor (vMoved = move(v)) =====
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/MoveConstructor, called, Move Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 13:26:43 2025, TestCase8/MoveConstructor, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase9/MoveAssignment, performed, ===== Test Case 9: Move Assignment (vTarget = move(v)) =====
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 13:26:43 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 13:26:43 2025, TestCase9/MoveAssignment, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:26:43 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase10/InvalidCapacity, started, ===== Test Case 10: Invalid Capacity =====
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 13:26:43 2025, TestCase11/RemoveFromEmpty, started, ===== Test Case 11: Remove From Empty =====
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 13:26:43 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:26:43 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 13:26:43 2025 -----
+
+
+Time: Wed Mar 19 13:26:43 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 13:27:15 2025, Logger/Constructor, initialised, Log file opened successfully
+
+
+----- Start of Log Block at Wed Mar 19 13:27:15 2025 -----
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase1/StackVectorCreation, performed, ===== Test Case 1: Creating Vector on Stack =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 13:27:15 2025, TestCase1/VectorInfo, performed, 
+v1 size: 4
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase2/HeapVectorCreation, performed, ===== Test Case 2: Creating Vector on Heap =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 13:27:15 2025, TestCase2/VectorInfo, performed, 
+v2 size: 4
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase3/UseVector, started, ===== Test Case 3: Passing Vector to Function by reference =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, TestCase3/UseVector, performed: Passed vector to function by reference, 
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/useVector, performed, 
+Passing Vector to Function by reference
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase4/CreateVector, performed, ===== Test Case 4: Returning Vector from Function =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/createVector, performed, Created instance of Vector using Function
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 13:27:15 2025, TestCase4/VectorInfo, performed, 
+v3 size: 3
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase5/LoopUsage, performed, ===== Test Case 5: Using Vector in a loop =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 13:27:15 2025, TestCase5/VectorInfo, performed, 
+Size of v: 5
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase6/CopyConstructor, performed, ===== Test Case 6: Using Copy Constructor (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase7/CopyAssignment, performed, ===== Test Case 7: Copy Assignment (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 13:27:15 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase8/MoveConstructor, performed, ===== Test Case 8: Using Move Constructor (vMoved = move(v)) =====
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/MoveConstructor, called, Move Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 13:27:15 2025, TestCase8/MoveConstructor, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, TestCase9/MoveAssignment, performed, ===== Test Case 9: Move Assignment (vTarget = move(v)) =====
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:27:15 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 13:27:15 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 13:27:15 2025, TestCase9/MoveAssignment, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:27:15 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:27:15 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:16 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:16 2025, TestCase10/InvalidCapacity, started, ===== Test Case 10: Invalid Capacity =====
+
+
+Time: Wed Mar 19 13:27:16 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+
+Time: Wed Mar 19 13:27:16 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 13:27:16 2025, TestCase11/RemoveFromEmpty, started, ===== Test Case 11: Remove From Empty =====
+
+
+Time: Wed Mar 19 13:27:16 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 13:27:16 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:27:16 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:27:16 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 13:27:16 2025 -----
+
+
+Time: Wed Mar 19 13:27:16 2025, Logger/Destructor, closing, Log file closing
+
+Time: Wed Mar 19 13:28:25 2025, Logger/Constructor, initialised, Log file opened successfully
+
+
+----- Start of Log Block at Wed Mar 19 13:28:25 2025 -----
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase1/StackVectorCreation, performed, ===== Test Case 1: Creating Vector on Stack =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 3 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 9 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 12 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 3
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 6
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 9
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 3 Elem: 12
+
+Time: Wed Mar 19 13:28:25 2025, TestCase1/VectorInfo, performed, 
+v1 size: 4
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase2/HeapVectorCreation, performed, ===== Test Case 2: Creating Vector on Heap =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/ParamaterisedConstructor, called, 
+Paramterised Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 2 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 4 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 6 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 8 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 2
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 4
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 6
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 3 Elem: 8
+
+Time: Wed Mar 19 13:28:25 2025, TestCase2/VectorInfo, performed, 
+v2 size: 4
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase3/UseVector, started, ===== Test Case 3: Passing Vector to Function by reference =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, TestCase3/UseVector, performed: Passed vector to function by reference, 
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/useVector, performed, 
+Passing Vector to Function by reference
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 10
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 20
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 30
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase4/CreateVector, performed, ===== Test Case 4: Returning Vector from Function =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/createVector, performed, Created instance of Vector using Function
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 97 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 98 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 99 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 97
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 98
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 99
+
+Time: Wed Mar 19 13:28:25 2025, TestCase4/VectorInfo, performed, 
+v3 size: 3
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase5/LoopUsage, performed, ===== Test Case 5: Using Vector in a loop =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 0 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 20 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 40 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 0
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 20
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 3 Elem: 30
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 4 Elem: 40
+
+Time: Wed Mar 19 13:28:25 2025, TestCase5/VectorInfo, performed, 
+Size of v: 5
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase6/CopyConstructor, performed, ===== Test Case 6: Using Copy Constructor (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 100 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 200 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 300 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/CopyConstructor, called, 
+Copy Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/removeElement, performed, Removed last element from vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 100
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 200
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 300
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase7/CopyAssignment, performed, ===== Test Case 7: Copy Assignment (vCopy = original) =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 5 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 10 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/CopyAssignment, started, 
+
+Time: Wed Mar 19 13:28:25 2025, Vector/CopyAssignment, performed, Copy Assignment Performed
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 88 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 89 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 2 Elem: 88
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 3 Elem: 89
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 5
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 10
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase8/MoveConstructor, performed, ===== Test Case 8: Using Move Constructor (vMoved = move(v)) =====
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 7 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 14 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/MoveConstructor, called, 
+Move Constructor Called
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 7
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 14
+
+Time: Wed Mar 19 13:28:25 2025, TestCase8/MoveConstructor, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase9/MoveAssignment, performed, ===== Test Case 9: Move Assignment (vTarget = move(v)) =====
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 15 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/addElement, performed, Added 30 to the end of the vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/MoveAssignment, started, 
+
+Time: Wed Mar 19 13:28:25 2025, Vector/MoveAssignment, performed, Move Assignment Performed
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 0 Elem: 15
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 1 Elem: 30
+
+Time: Wed Mar 19 13:28:25 2025, TestCase9/MoveAssignment, performed, 
+Testing successful move
+
+Time: Wed Mar 19 13:28:25 2025, VectorUtils/displayArr, performed, 
+Displaying Vector Elements:
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase10/InvalidCapacity, started, ===== Test Case 10: Invalid Capacity =====
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase10/InvalidCapacity, performed, Attempting to create vector with capacity 0
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase10/InvalidCapacity, error, Caught exception: Capacity cannot be zero
+
+Time: Wed Mar 19 13:28:25 2025, TestCase11/RemoveFromEmpty, started, ===== Test Case 11: Remove From Empty =====
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase11/RemoveFromEmpty, performed, Attempting to remove element from an empty vector
+
+Time: Wed Mar 19 13:28:25 2025, Vector/DefaultConstructor, called, 
+Default Constructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, Vector/Destructor, called, Destructor Called
+
+
+Time: Wed Mar 19 13:28:25 2025, TestCase11/RemoveFromEmpty, error, Caught exception: Cannot remove element from an empty vector
+
+----- End of Log Block at Wed Mar 19 13:28:25 2025 -----
+
+
+Time: Wed Mar 19 13:28:25 2025, Logger/Destructor, closing, Log file closing

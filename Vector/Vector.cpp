@@ -14,8 +14,7 @@ Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
 	objectCount++;
 
-	cout << "\nDefault Constructor Called\n" << endl;
-	Logger::instance().log("Vector/DefaultConstructor", "called", "capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/DefaultConstructor", "called", "\nDefault Constructor Called\n");
 }
 
 // Parameterised Constructor
@@ -29,8 +28,7 @@ Vector::Vector(size_t size) : _capacity(size), _length(0)
 
 	objectCount++;
 
-	cout << "\nParamterised Constructor Called\n" << endl;
-	Logger::instance().log("Vector/ParamaterisedConstructor", "called", "capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/ParamaterisedConstructor", "called", "\nParamterised Constructor Called\n");
 }
 
 // Copy Constructor
@@ -45,8 +43,7 @@ Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other.
 
 	objectCount++;
 
-	cout << "\nCopy Constructor Called\n" << endl;
-	Logger::instance().log("Vector/CopyConstructor", "called", "capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/CopyConstructor", "called", "\nCopy Constructor Called\n");
 }
 
 // Move Constructor
@@ -58,8 +55,7 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
 
 	objectCount++;
 
-	cout << "\nMove Constructor Called\n" << endl;
-	Logger::instance().log("Vector/MoveConstructor", "called", "capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/MoveConstructor", "called", "\nMove Constructor Called");
 }
 
 // Copy Assignment
@@ -67,7 +63,7 @@ Vector& Vector::operator=(const Vector& other)
 {
 	if (&other != this)
 	{
-		Logger::instance().log("Vector/CopyAssignment", "started", "Source capacity: " + to_string(other._capacity));
+		Logger::instance().log("Vector/CopyAssignment", "started");
 
 		delete[] _arr;
 
@@ -82,8 +78,7 @@ Vector& Vector::operator=(const Vector& other)
 		{
 			_arr[i] = other._arr[i];
 		}
-		cout << "Copy Assignment Performed\n" << endl;
-		Logger::instance().log("Vector/CopyAssignment", "performed", "Finished copy assignment. New capacity: " + to_string(_capacity));
+		Logger::instance().log("Vector/CopyAssignment", "performed", "Copy Assignment Performed\n");
 	}
 	// Return the current object by reference to allow chained assignments
 	return *this;
@@ -94,7 +89,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
 {
 	if (&other != this)
 	{
-		Logger::instance().log("Vector/MoveAssignment", "started", "Source capacity: " + to_string(other._capacity));
+		Logger::instance().log("Vector/MoveAssignment", "started");
 
 		delete[] _arr;
 		_arr = other._arr;
@@ -105,8 +100,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
 		other._capacity = 0;
 		other._length = 0;
 
-		cout << "Move Assignment Performed\n" << endl;
-		Logger::instance().log("Vector/MoveAssignment", "performed", "Finished move assignment. New capacity: " + to_string(_capacity));
+		Logger::instance().log("Vector/MoveAssignment", "performed", "Move Assignment Performed");
 	}
 
 	return *this;
@@ -118,8 +112,7 @@ Vector::~Vector()
 	delete[] _arr;
 	objectCount--;
 
-	cout << "Destructor Called\n" << endl;
-	Logger::instance().log("Vector/Destructor", "called", "capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/Destructor", "called", "Destructor Called\n");
 }
 
 // Add to end of Vector
@@ -127,14 +120,15 @@ void Vector::addElement(int num)
 {
 	if (_length == _capacity)
 	{
-		Logger::instance().log("Vector/addElement", "performed", "Capacity reached. Current capacity: " + to_string(_capacity));
+		Logger::instance().log("Vector/addElement", "performed");
 		resize();
 	}
 
 	_arr[_length++] = num;
 
-	cout << "Added " << num << " to the end of the vector" << endl;
-	Logger::instance().log("Vector/addElement", "performed", "Element added. New length: " + to_string(_length));
+	string consoleMessage = "Added " + to_string(num) + " to the end of the vector";
+
+	Logger::instance().log("Vector/addElement", "performed", consoleMessage);
 }
 
 // Remove from end of Vector
@@ -145,18 +139,15 @@ void Vector::removeElement()
 		throw underflow_error("Cannot remove element from an empty vector");
 	}
 
-	Logger::instance().log("Vector/removeElement", "performed", "Length valid for removing. Current length: " + to_string(_length));
-
 	_length--;
 
-	cout << "Removed last element from vector" << endl;
-	Logger::instance().log("Vector/removeElement", "performed", "Element removed. New length: " + to_string(_length));
+	Logger::instance().log("Vector/removeElement", "performed", "Removed last element from vector");
 }
 
 // Resizes the vector
 void Vector::resize()
 {
-	Logger::instance().log("Vector/Resize", "performed", "Reallocating array memory. capacity: " + to_string(_capacity));
+	Logger::instance().log("Vector/Resize", "performed");
 
 	try
 	{
@@ -169,8 +160,7 @@ void Vector::resize()
 		_arr = newArr;
 		_capacity *= 2;
 
-		cout << "\nVector resized\n" << endl;
-		Logger::instance().log("Vector/Resize", "performed", "Reallocation complete. New capacity: " + to_string(_capacity));
+		Logger::instance().log("Vector/Resize", "performed", "\nVector resized\n");
 	}
 	catch (const bad_alloc& e)
 	{

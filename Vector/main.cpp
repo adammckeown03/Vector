@@ -24,6 +24,7 @@ int main()
 	testCase9_MoveAssignment(utils);
 
 	testCase10_InvalidCapacity();
+	testCase11_RemoveFromEmpty();
 
 	Logger::instance().endLogBlock();
 

@@ -25,7 +25,7 @@ Logger::Logger()
 	}
 	else
 	{
-		log("Logger/Constructor", "initialised", "Log file opened successfully");
+		log("Logger/Constructor", "initialised", "Log file opened successfully\n");
 	}
 }
 
@@ -68,16 +68,25 @@ string Logger::getCurrentTime()
 	return timeStr;
 }
 
-/// Append a log entry to the open file.
-void Logger::log(const string& action, const string& status, const string& details)
+// Log function that allows different console and log file messages.
+void Logger::log(const string& action, const string& status, const string& consoleMessage)
 {
+	string logMessage = "\nTime: " + getCurrentTime() + ", " + action + ", " + status + ", " + consoleMessage;
+
+	// Write to the log file.
 	if (logFile.is_open())
 	{
-		logFile << "\nTime: " << getCurrentTime() << ", " << action << ", " << status << ", " << details << endl;
+		logFile << logMessage << endl;
 	}
 	else
 	{
 		cerr << "Error: log file is not open" << endl;
+	}
+
+	// If a console message was provided, print it to the console.
+	if (!consoleMessage.empty())
+	{
+		cout << consoleMessage << endl;
 	}
 }
 

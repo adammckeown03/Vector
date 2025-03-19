@@ -12,7 +12,7 @@ public:
     Logger(const Logger&) = delete;
     Logger& operator=(const Logger&) = delete;
 
-    void log(const std::string& action, const std::string& status, const std::string& details);
+    void log(const std::string& action, const std::string& status, const std::string& consoleMessage = "");
     void startLogBlock();
     void endLogBlock();
 
