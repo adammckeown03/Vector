@@ -12,159 +12,192 @@ int Vector::objectCount = 0;
 // Default Constructor
 Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
-	objectCount++;
+    objectCount++;
 
-	Logger::instance().log("Vector/DefaultConstructor", "called", "\nDefault Constructor Called\n");
+    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+        "Default constructor called. Capacity: " + to_string(_capacity),
+        "Default Constructor Called");
 }
 
 // Parameterised Constructor
 Vector::Vector(size_t size) : _capacity(size), _length(0)
 {
-	if (size == 0)
-	{
-		throw invalid_argument("Capacity cannot be zero");
-	}
-	_arr = new int[size];
+    if (size == 0)
+    {
+        Logger::instance().log("[ERROR] Vector Constructor", "failed",
+            "Attempted to create a vector with capacity 0.",
+            "Error: Vector capacity cannot be zero!");
 
-	objectCount++;
+        throw invalid_argument("Capacity cannot be zero");
+    }
+    _arr = new int[size];
 
-	Logger::instance().log("Vector/ParamaterisedConstructor", "called", "\nParamterised Constructor Called\n");
+    objectCount++;
+
+    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+        "Parameterised constructor called. Capacity: " + to_string(_capacity),
+        "Parameterised Constructor Called");
 }
 
 // Copy Constructor
 Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other._length)
 {
-	_arr = new int[other._capacity];
+    _arr = new int[other._capacity];
 
-	for (size_t i = 0; i < _length; i++)
-	{
-		_arr[i] = other._arr[i];
-	}
+    for (size_t i = 0; i < _length; i++)
+    {
+        _arr[i] = other._arr[i];
+    }
 
-	objectCount++;
+    objectCount++;
 
-	Logger::instance().log("Vector/CopyConstructor", "called", "\nCopy Constructor Called\n");
+    Logger::instance().log("[DEBUG] Vector Copy Constructor", "successful",
+        "Copy constructor called. Capacity: " + to_string(_capacity),
+        "Copy Constructor Called");
 }
 
 // Move Constructor
 Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._capacity), _length(other._length)
 {
-	other._arr = nullptr;
-	other._capacity = 0;
-	other._length = 0;
+    other._arr = nullptr;
+    other._capacity = 0;
+    other._length = 0;
 
-	objectCount++;
+    objectCount++;
 
-	Logger::instance().log("Vector/MoveConstructor", "called", "\nMove Constructor Called");
+    Logger::instance().log("[DEBUG] Vector Move Constructor", "successful",
+        "Move constructor called. Capacity: " + to_string(_capacity),
+        "Move Constructor Called");
 }
 
 // Copy Assignment
 Vector& Vector::operator=(const Vector& other)
 {
-	if (&other != this)
-	{
-		Logger::instance().log("Vector/CopyAssignment", "started");
+    if (&other != this)
+    {
+        Logger::instance().log("[DEBUG] Vector Copy Assignment", "started",
+            "Copy assignment started. Source capacity: " + to_string(other._capacity));
 
-		delete[] _arr;
+        delete[] _arr;
 
-		// Copy the resources from the source object
-		_arr = new int[other._capacity];
-		_capacity = other._capacity;
-		_length = other._length;
+        // Copy the resources from the source object
+        _arr = new int[other._capacity];
+        _capacity = other._capacity;
+        _length = other._length;
 
-		// Copy each element from the source object's array
-		// to this objects array
-		for (size_t i = 0; i < _length; i++)
-		{
-			_arr[i] = other._arr[i];
-		}
-		Logger::instance().log("Vector/CopyAssignment", "performed", "Copy Assignment Performed\n");
-	}
-	// Return the current object by reference to allow chained assignments
-	return *this;
+        // Copy each element from the source object's array
+        for (size_t i = 0; i < _length; i++)
+        {
+            _arr[i] = other._arr[i];
+        }
+
+        Logger::instance().log("[DEBUG] Vector Copy Assignment", "successful",
+            "Copy assignment completed. New capacity: " + to_string(_capacity),
+            "Copy Assignment Performed");
+    }
+    return *this;
 }
 
 // Move Assignment
 Vector& Vector::operator=(Vector&& other) noexcept
 {
-	if (&other != this)
-	{
-		Logger::instance().log("Vector/MoveAssignment", "started");
+    if (&other != this)
+    {
+        Logger::instance().log("[DEBUG] Vector Move Assignment", "started",
+            "Move assignment started. Source capacity: " + to_string(other._capacity));
 
-		delete[] _arr;
-		_arr = other._arr;
-		_capacity = other._capacity;
-		_length = other._length;
+        delete[] _arr;
+        _arr = other._arr;
+        _capacity = other._capacity;
+        _length = other._length;
 
-		other._arr = nullptr;
-		other._capacity = 0;
-		other._length = 0;
+        other._arr = nullptr;
+        other._capacity = 0;
+        other._length = 0;
 
-		Logger::instance().log("Vector/MoveAssignment", "performed", "Move Assignment Performed");
-	}
-
-	return *this;
+        Logger::instance().log("[DEBUG] Vector Move Assignment", "successful",
+            "Move assignment completed. New capacity: " + to_string(_capacity),
+            "Move Assignment Performed");
+    }
+    return *this;
 }
 
 // Destructor
 Vector::~Vector()
 {
-	delete[] _arr;
-	objectCount--;
+    delete[] _arr;
+    objectCount--;
 
-	Logger::instance().log("Vector/Destructor", "called", "Destructor Called\n");
+    Logger::instance().log("[DEBUG] Vector Destructor", "called",
+        "Destructor called. Capacity was: " + to_string(_capacity),
+        "Destructor Called");
 }
 
 // Add to end of Vector
 void Vector::addElement(int num)
 {
-	if (_length == _capacity)
-	{
-		Logger::instance().log("Vector/addElement", "performed");
-		resize();
-	}
+    if (_length == _capacity)
+    {
+        Logger::instance().log("[INFO] Vector Resize", "needed",
+            "Capacity reached. Resizing vector. Old capacity: " + to_string(_capacity) +
+            ", new capacity: " + to_string(_capacity * 2),
+            "Vector capacity reached. Resizing...");
+        resize();
+    }
 
-	_arr[_length++] = num;
+    _arr[_length++] = num;
 
-	string consoleMessage = "Added " + to_string(num) + " to the end of the vector";
+    string consoleMessage = "Added " + to_string(num) + " to the end of the vector";
 
-	Logger::instance().log("Vector/addElement", "performed", consoleMessage);
+    Logger::instance().log("[INFO] Vector Add Element", "successful",
+        "Element added. Value: " + to_string(num) + ", New length: " + to_string(_length),
+        consoleMessage);
 }
 
 // Remove from end of Vector
 void Vector::removeElement()
 {
-	if (_length == 0)
-	{
-		throw underflow_error("Cannot remove element from an empty vector");
-	}
+    if (_length == 0)
+    {
+        Logger::instance().log("[ERROR] Vector Remove Element", "failed",
+            "Attempted to remove from an empty vector",
+            "Error: Cannot remove from an empty vector.");
+        throw underflow_error("Cannot remove element from an empty vector");
+    }
 
-	_length--;
+    _length--;
 
-	Logger::instance().log("Vector/removeElement", "performed", "Removed last element from vector");
+    Logger::instance().log("[INFO] Vector Remove Element", "successful",
+        "Element removed. New length: " + to_string(_length),
+        "Removed last element from vector");
 }
 
 // Resizes the vector
 void Vector::resize()
 {
-	Logger::instance().log("Vector/Resize", "performed");
+    Logger::instance().log("[INFO] Vector Resize", "started",
+        "Reallocating memory. Current capacity: " + to_string(_capacity));
 
-	try
-	{
-		int* newArr = new int[_capacity * 2];
-		for (size_t i = 0; i < _length; i++)
-		{
-			newArr[i] = _arr[i];
-		}
-		delete[] _arr;
-		_arr = newArr;
-		_capacity *= 2;
+    try
+    {
+        int* newArr = new int[_capacity * 2];
+        for (size_t i = 0; i < _length; i++)
+        {
+            newArr[i] = _arr[i];
+        }
+        delete[] _arr;
+        _arr = newArr;
+        _capacity *= 2;
 
-		Logger::instance().log("Vector/Resize", "performed", "\nVector resized\n");
-	}
-	catch (const bad_alloc& e)
-	{
-		Logger::instance().log("Vector/Resize", "error", "Memory allocation failed during resize: " + string(e.what()));
-		throw;
-	}
+        Logger::instance().log("[INFO] Vector Resize", "successful",
+            "Reallocation complete. New capacity: " + to_string(_capacity),
+            "Vector resized successfully");
+    }
+    catch (const bad_alloc& e)
+    {
+        Logger::instance().log("[ERROR] Vector Resize", "failed",
+            "Memory allocation failed: " + string(e.what()),
+            "Error: Vector resize failed due to insufficient memory.");
+        throw;
+    }
 }

@@ -1,7 +1,9 @@
 #include <iostream>
+#include <sstream>
 #include <fstream>
 #include <chrono>
 #include <ctime>
+#include <iomanip>
 #include <string>
 
 #include "Logger.h"
@@ -47,31 +49,24 @@ string Logger::getCurrentTime()
 	// Convert time to time_t
 	time_t nowTime = chrono::system_clock::to_time_t(now);
 
-	// Prepare a buffer for time string
-	char buf[26];
+	// Convert to local time struct
+	struct tm timeStruct;
+	localtime_s(&timeStruct, &nowTime);
 
-	// Safely convert time to a C-string
-	errno_t err = ctime_s(buf, sizeof(buf), &nowTime);
-	if (err)
-	{
-		return "unknown time";
-	}
+	// Prepare buffer for formatted time
+	char buf[20];
 
-	// Create a string for the buffer
-	string timeStr(buf);
+	// Format time as YYYY-MM-DD HH:MM:SS
+	strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &timeStruct);
 
-	// Remove trailing newline character
-	if (!timeStr.empty() && timeStr.back() == '\n')
-	{
-		timeStr.pop_back();
-	}
-	return timeStr;
+	return string(buf);
 }
 
 // Log function that allows different console and log file messages.
-void Logger::log(const string& action, const string& status, const string& consoleMessage)
+void Logger::log(const string& action, const string& status, const string& details, const string& consoleMessage)
 {
-	string logMessage = "\nTime: " + getCurrentTime() + ", " + action + ", " + status + ", " + consoleMessage;
+	string timestamp = getCurrentTime();
+	string logMessage = timestamp + " " + action + " - " + status + " | " + details;
 
 	// Write to the log file.
 	if (logFile.is_open())
@@ -83,35 +78,45 @@ void Logger::log(const string& action, const string& status, const string& conso
 		cerr << "Error: log file is not open" << endl;
 	}
 
-	// If a console message was provided, print it to the console.
+	// If a console message was provided, print it.
 	if (!consoleMessage.empty())
 	{
 		cout << consoleMessage << endl;
 	}
 }
 
-// Write a start log block marker.
-void Logger::startLogBlock()
+// Start of a test case block.
+void Logger::startTestCase(const string& testCaseName)
 {
+	string timestamp = getCurrentTime();
+	string header = "\n-- " + testCaseName + " --";
+
 	if (logFile.is_open())
 	{
-		logFile << "\n----- Start of Log Block at " << getCurrentTime() << " -----\n" << endl;
+		logFile << header << endl;
 	}
-	else
-	{
-		cerr << "Error: log file is not open" << endl;
-	}
+	cout << header << endl;
 }
 
-// Write an end log block marker.
-void Logger::endLogBlock()
+// Log vector content (for debugging or verification purposes)
+void Logger::logVectorContent(const string& context, const Vector& vec)
 {
+	string timestamp = getCurrentTime();
+	stringstream contentStream;
+	contentStream << timestamp << " " << context << " (length: " << vec.getLength() << "): { ";
+
+	for (size_t i = 0; i < vec.getLength(); i++)
+	{
+		contentStream << vec.getElement(i);
+		if (i < vec.getLength() - 1)
+		{
+			contentStream << ", ";
+		}
+	}
+	contentStream << " }";
+
 	if (logFile.is_open())
 	{
-		logFile << "\n----- End of Log Block at " << getCurrentTime() << " -----\n" << endl;
-	}
-	else
-	{
-		cerr << "Error: log file is not open" << endl;
+		logFile << contentStream.str() << endl;
 	}
 }

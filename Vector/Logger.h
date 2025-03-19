@@ -4,6 +4,8 @@
 #include <string>
 #include <fstream>
 
+#include "Vector.h"
+
 class Logger
 {
 public:
@@ -12,9 +14,9 @@ public:
     Logger(const Logger&) = delete;
     Logger& operator=(const Logger&) = delete;
 
-    void log(const std::string& action, const std::string& status, const std::string& consoleMessage = "");
-    void startLogBlock();
-    void endLogBlock();
+    void log(const std::string& action, const std::string& status, const std::string& details, const std::string& consoleMessage = "");
+    void startTestCase(const std::string& testCaseName);
+    void logVectorContent(const std::string& context, const Vector& vec);
 
 private:
     Logger();
