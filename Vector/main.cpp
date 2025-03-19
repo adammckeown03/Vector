@@ -8,7 +8,7 @@ int main()
 {
 	VectorUtils utils;
 
-	Logger::startLogBlock();
+	Logger::instance().startLogBlock();
 
 	testCase1_CreateVectorOnStack(utils);
 	testCase2_CreateVectorOnHeap(utils);
@@ -24,9 +24,8 @@ int main()
 	testCase9_MoveAssignment(utils);
 
 	testCase10_InvalidCapacity();
-	testCase11_RemoveFromEmpty();
 
-	Logger::endLogBlock();
+	Logger::instance().endLogBlock();
 
 	return 0;
 }

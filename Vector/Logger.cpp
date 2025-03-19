@@ -6,78 +6,103 @@
 
 #include "Logger.h"
 
-// Unnamed namespace makes function private to file -> Enscapsulation
-namespace
+using namespace std;
+
+// Returns the single instance of Logger.
+Logger & Logger::instance()
 {
-	std::string getCurrentTime()
-	{
-		// Get current system time
-		auto now = std::chrono::system_clock::now();
-
-		// Convert time to time_t
-		std::time_t nowTime = std::chrono::system_clock::to_time_t(now);
-
-		// Prepare a buffer for time string
-		char buf[26];
-
-		// Safely convert time to a C-string
-		errno_t err = ctime_s(buf, sizeof(buf), &nowTime);
-		if (err)
-		{
-			return "unknown time";
-		}
-
-		// Create a string for the buffer
-		std::string timeStr(buf);
-
-		// Remove trailing newline character
-		if (!timeStr.empty() && timeStr.back() == '\n')
-		{
-			timeStr.pop_back();
-		}
-		return timeStr;
-	}
+    static Logger instance;
+    return instance;
 }
 
-// Layout of log & append to .txt file
-void Logger::log(const std::string& action, const std::string& status, const std::string& details)
+// Constructor: Open the log file once for the lifetime of the Logger instance.
+Logger::Logger()
 {
-	std::ofstream outputFile("Logs.txt", std::ios::app);
-
-	if (outputFile.is_open())
+	logFile.open("Logs.txt", ios::app);
+	if (!logFile.is_open())
 	{
-		outputFile << "\nTime: " << getCurrentTime() << ", " << action << ", " << status << ", " << details << "\n";
+		cerr << "Error opening log file" << endl;
 	}
 	else
 	{
-		std::cerr << "Error opening file\n";
+		log("Logger/Constructor", "initialised", "Log file opened successfully");
 	}
 }
 
-// Start of log block
+// Destructor: Close the log file at program exit.
+Logger::~Logger()
+{
+	if (logFile.is_open())
+	{
+		log("Logger/Destructor", "closing", "Log file closing");
+		logFile.close();
+	}
+}
+
+string Logger::getCurrentTime()
+{
+	// Get current system time
+	auto now = chrono::system_clock::now();
+
+	// Convert time to time_t
+	time_t nowTime = chrono::system_clock::to_time_t(now);
+
+	// Prepare a buffer for time string
+	char buf[26];
+
+	// Safely convert time to a C-string
+	errno_t err = ctime_s(buf, sizeof(buf), &nowTime);
+	if (err)
+	{
+		return "unknown time";
+	}
+
+	// Create a string for the buffer
+	string timeStr(buf);
+
+	// Remove trailing newline character
+	if (!timeStr.empty() && timeStr.back() == '\n')
+	{
+		timeStr.pop_back();
+	}
+	return timeStr;
+}
+
+/// Append a log entry to the open file.
+void Logger::log(const string& action, const string& status, const string& details)
+{
+	if (logFile.is_open())
+	{
+		logFile << "\nTime: " << getCurrentTime() << ", " << action << ", " << status << ", " << details << endl;
+	}
+	else
+	{
+		cerr << "Error: log file is not open" << endl;
+	}
+}
+
+// Write a start log block marker.
 void Logger::startLogBlock()
 {
-	std::ofstream outputFile("Logs.txt", std::ios::app);
-	if (outputFile.is_open())
+	if (logFile.is_open())
 	{
-		outputFile << "\n----- Start of Log Block at " << getCurrentTime() << " -----\n";
+		logFile << "\n----- Start of Log Block at " << getCurrentTime() << " -----\n" << endl;
 	}
 	else
 	{
-		std::cerr << "Error opening file\n";
+		cerr << "Error: log file is not open" << endl;
 	}
 }
 
-// End of log block
+// Write an end log block marker.
 void Logger::endLogBlock()
 {
-	std::ofstream outputFile("Logs.txt", std::ios::app);
-	if (outputFile.is_open())
+	if (logFile.is_open())
 	{
-		outputFile << "\n----- End of Log Block at " << getCurrentTime() << " -----\n";
+		logFile << "\n----- End of Log Block at " << getCurrentTime() << " -----\n" << endl;
 	}
 	else
 	{
-		std::cerr << "Error opening file\n";
+		cerr << "Error: log file is not open" << endl;
 	}
 }

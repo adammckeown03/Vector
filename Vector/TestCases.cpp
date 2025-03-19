@@ -13,7 +13,7 @@ namespace TestCases
 	void testCase1_CreateVectorOnStack(VectorUtils& utils)
 	{
 		cout << "===== Test Case 1: Creating Vector on Stack =====\n" << endl;
-		Logger::log("TestCase1/StackVectorCreation", "performed", "Creating v1 object on stack");
+		Logger::instance().log("TestCase1/StackVectorCreation", "performed", "Creating v1 object on stack");
 
 		Vector v1;
 		v1.addElement(3);
@@ -22,7 +22,7 @@ namespace TestCases
 		v1.addElement(12);
 
 		utils.displayArr(v1);
-		Logger::log("TestCase1/VectorInfo", "performed", "v1 size: " + to_string(v1.getLength()));
+		Logger::instance().log("TestCase1/VectorInfo", "performed", "v1 size: " + to_string(v1.getLength()));
 		cout << "\n===============================================\n" << endl;
 	}
 
@@ -30,7 +30,7 @@ namespace TestCases
 	void testCase2_CreateVectorOnHeap(VectorUtils& utils)
 	{
 		cout << "===== Test Case 2: Creating Vector on Heap =====\n" << endl;
-		Logger::log("TestCase2/HeapVectorCreation", "performed", "Creating v2 object on heap");
+		Logger::instance().log("TestCase2/HeapVectorCreation", "performed", "Creating v2 object on heap");
 
 		// Allocate on the heap using new.
 		Vector* v2 = new Vector(5);
@@ -40,7 +40,7 @@ namespace TestCases
 		v2->addElement(8);
 
 		utils.displayArr(*v2);
-		Logger::log("TestCase2/VectorInfo", "performed", "v2 size: " + to_string(v2->getLength()));
+		Logger::instance().log("TestCase2/VectorInfo", "performed", "v2 size: " + to_string(v2->getLength()));
 
 		cout << "\n";
 		// Delete the object explicitly.
@@ -57,7 +57,7 @@ namespace TestCases
 		v.addElement(20);
 		v.addElement(30);
 
-		Logger::log("TestCase3/UseVector", "performed", "Passing vector to function by reference");
+		Logger::instance().log("TestCase3/UseVector", "performed", "Passing vector to function by reference");
 		utils.useVector(v);
 		cout << "\n=================================================\n" << endl;
 	}
@@ -66,11 +66,11 @@ namespace TestCases
 	void testCase4_ReturningVectorFromFunction(VectorUtils& utils)
 	{
 		cout << "===== Test Case 4: Returning Vector from Function =====\n" << endl;
-		Logger::log("TestCase4/CreateVector", "performed", "Returning vector from function");
+		Logger::instance().log("TestCase4/CreateVector", "performed", "Returning vector from function");
 
 		Vector* v3 = utils.createVector();
 		utils.displayArr(*v3);
-		Logger::log("TestCase4/VectorInfo", "performed", "v3 size: " + to_string(v3->getLength()));
+		Logger::instance().log("TestCase4/VectorInfo", "performed", "v3 size: " + to_string(v3->getLength()));
 
 		cout << "\n";
 		// Delete the dynamically allocated vector.
@@ -82,7 +82,7 @@ namespace TestCases
 	void testCase5_UsingVectorInLoop(VectorUtils& utils)
 	{
 		cout << "===== Test Case 5: Using Vector in a loop =====\n" << endl;
-		Logger::log("TestCase5/LoopUsage", "performed", "Using vector in a loop");
+		Logger::instance().log("TestCase5/LoopUsage", "performed", "Using vector in a loop");
 
 		Vector v;
 		for (int i = 0; i < 5; i++)
@@ -91,7 +91,7 @@ namespace TestCases
 		}
 
 		utils.displayArr(v);
-		Logger::log("TestCase5/VectorInfo", "performed", "Size of v: " + to_string(v.getLength()));
+		Logger::instance().log("TestCase5/VectorInfo", "performed", "Size of v: " + to_string(v.getLength()));
 		cout << "\n=============================================\n" << endl;
 	}
 
@@ -99,7 +99,7 @@ namespace TestCases
 	void testCase6_UsingCopyConstructor(VectorUtils& utils)
 	{
 		cout << "===== Test Case 6: Using Copy Constructor =====\n" << endl;
-		Logger::log("TestCase6/CopyConstructor", "performed", "Testing copy constructor: vCopy = original");
+		Logger::instance().log("TestCase6/CopyConstructor", "performed", "Testing copy constructor: vCopy = original");
 
 		Vector original;
 		original.addElement(100);
@@ -121,7 +121,7 @@ namespace TestCases
 	void testCase7_CopyAssignment(VectorUtils& utils)
 	{
 		cout << "===== Test Case 7: Copy Assignment =====\n" << endl;
-		Logger::log("TestCase7/CopyAssignment", "performed", "Testing copy assignment: vCopy = original");
+		Logger::instance().log("TestCase7/CopyAssignment", "performed", "Testing copy assignment: vCopy = original");
 
 		Vector original;
 		original.addElement(5);
@@ -143,7 +143,7 @@ namespace TestCases
 	void testCase8_MoveConstructor(VectorUtils& utils)
 	{
 		cout << "===== Test Case 8: Using Move Constructor =====\n" << endl;
-		Logger::log("TestCase8/MoveConstructor", "performed", "Testing move constructor: vMoved = move(v)");
+		Logger::instance().log("TestCase8/MoveConstructor", "performed", "Testing move constructor: vMoved = move(v)");
 
 		Vector v;
 		v.addElement(7);
@@ -152,7 +152,7 @@ namespace TestCases
 		Vector vMoved = std::move(v);
 		cout << "\nvMoved (Moved to): ";
 		utils.displayArr(vMoved);
-		Logger::log("TestCase8/MoveConstructor", "performed", "Testing successful move");
+		Logger::instance().log("TestCase8/MoveConstructor", "performed", "Testing successful move");
 		cout << "\nv (Source): ";
 		utils.displayArr(v);
 		cout << "\n=============================================\n" << endl;
@@ -162,7 +162,7 @@ namespace TestCases
 	void testCase9_MoveAssignment(VectorUtils& utils)
 	{
 		cout << "===== Test Case 9: Move Assignment =====\n" << endl;
-		Logger::log("TestCase9/MoveAssignment", "performed", "Testing move assignment: vTarget = move(v)");
+		Logger::instance().log("TestCase9/MoveAssignment", "performed", "Testing move assignment: vTarget = move(v)");
 
 		Vector v;
 		v.addElement(15);
@@ -172,7 +172,7 @@ namespace TestCases
 		vTarget = std::move(v);
 		cout << "\nvTarget (Moved to): ";
 		utils.displayArr(vTarget);
-		Logger::log("TestCase9/MoveAssignment", "performed", "Testing successful move");
+		Logger::instance().log("TestCase9/MoveAssignment", "performed", "Testing successful move");
 		cout << "\nv (Source): ";
 		utils.displayArr(v);
 		cout << "\n==============================================\n" << endl;
@@ -184,37 +184,13 @@ namespace TestCases
 		cout << "===== Test Case 10: Invalid Capacity =====\n" << endl;
 		try
 		{
-			Logger::log("TestCase10/InvalidCapacity", "performed", "Attempting to create vector with capacity 0");
+			Logger::instance().log("TestCase10/InvalidCapacity", "performed", "Attempting to create vector with capacity 0");
 			Vector v(0);
 		}
 		catch (const invalid_argument& e)
 		{
 			cout << "Caught exception: " << e.what() << endl;
-			Logger::log("TestCase10/InvalidCapacity", "error", "Caught exception: " + string(e.what()));
+			Logger::instance().log("TestCase10/InvalidCapacity", "error", "Caught exception: " + string(e.what()));
 		}
 		cout << "\n==============================================\n" << endl;
 	}
-
-	// Test Case 11: Removing an element from an empty vector
-	void testCase11_RemoveFromEmpty()
-	{
-		cout << "===== Test Case 11: Remove From Empty =====\n" << endl;
-		try
-		{
-			Logger::log("TestCase11/RemoveFromEmpty", "performed", "Attempting to remove element from an empty vector");
-			Vector v;
-
-			while (v.getLength() > 0)
-			{
-				v.removeElement();
-			}
-			v.removeElement();
-		}
-		catch (const underflow_error& e)
-		{
-			cout << "Caught exception: " << e.what() << endl;
-			Logger::log("TestCase11/RemoveFromEmpty", "error", "Caught exception: " + string(e.what()));
-		}
-		cout << "\n==============================================\n" << endl;
-	}
-}

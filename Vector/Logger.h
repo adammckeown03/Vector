@@ -2,14 +2,26 @@
 #define LOGGER_H
 
 #include <string>
+#include <fstream>
 
 class Logger
 {
 public:
-	void static log(const std::string& action, const std::string& status, const std::string& details);
+    static Logger & instance();
 
-	void static startLogBlock();
-	void static endLogBlock();
+    Logger(const Logger&) = delete;
+    Logger& operator=(const Logger&) = delete;
+
+    void log(const std::string& action, const std::string& status, const std::string& details);
+    void startLogBlock();
+    void endLogBlock();
+
+private:
+    Logger();
+    ~Logger();
+
+    std::ofstream logFile;
+    std::string getCurrentTime();
 };
 
 #endif
