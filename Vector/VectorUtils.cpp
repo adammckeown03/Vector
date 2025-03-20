@@ -9,13 +9,12 @@ using namespace std;
 void VectorUtils::displayArr(const Vector& v)
 {
     Logger::instance().log("[INFO] Vector Display", "started",
-        "Displaying vector elements. Length: " + to_string(v.getLength()),
-        "Displaying Vector Elements:");
+        "[Vector Content] Size: " + to_string(v.getLength()));
 
     for (size_t i = 0; i < v.getLength(); ++i)
     {
-        string elementInfo = "Index " + to_string(i) + " | Value: " + to_string(v.getElement(i));
-        Logger::instance().log("[INFO] Vector Display", "element", elementInfo, elementInfo);
+        Logger::instance().log("[INFO] Vector Display", "element",
+            "  [" + to_string(i) + "] -> " + to_string(v.getElement(i)));
     }
 }
 
@@ -23,8 +22,7 @@ void VectorUtils::displayArr(const Vector& v)
 void VectorUtils::useVector(const Vector& v)
 {
     Logger::instance().log("[INFO] Vector Processing", "started",
-        "Using vector. Length: " + to_string(v.getLength()),
-        "Processing vector passed by reference.");
+        "[Vector Info] Using vector passed by refernce in function. Length: " + to_string(v.getLength()));
 
     displayArr(v);
 }
@@ -35,8 +33,7 @@ Vector* VectorUtils::createVector()
     Vector* v = new Vector();
 
     Logger::instance().log("[DEBUG] Vector Creation", "successful",
-        "Created instance of Vector on heap",
-        "Created a new Vector instance.");
+        "[Vector Info] Created instance of Vector on heap");
 
     v->addElement(97);
     v->addElement(98);

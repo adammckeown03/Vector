@@ -21,7 +21,8 @@ namespace TestCases
 		v1.addElement(12);
 
 		utils.displayArr(v1);
-		Logger::instance().log("[INFO] Test Case 1", "completed", "Vector created on stack. Size: " + to_string(v1.getLength()));
+		Logger::instance().log("[INFO] Test Case 1", "completed", 
+			"[Test Result] Vector created on stack. Size: " + to_string(v1.getLength()));
 	}
 
 	// Test Case 2: Creating a vector on the heap.
@@ -36,7 +37,8 @@ namespace TestCases
 		v2->addElement(8);
 
 		utils.displayArr(*v2);
-		Logger::instance().log("[INFO] Test Case 2", "completed", "Vector created on heap. Size: " + to_string(v2->getLength()));
+		Logger::instance().log("[INFO] Test Case 2", "completed", 
+			"[Test Result] Vector created on heap. Size: " + to_string(v2->getLength()));
 
 		delete v2;
 	}
@@ -50,9 +52,11 @@ namespace TestCases
 		v.addElement(10);
 		v.addElement(20);
 		v.addElement(30);
-
-		Logger::instance().log("[INFO] Test Case 3", "performed", "Vector passed to function. Size: " + to_string(v.getLength()));
+		
 		utils.useVector(v);
+
+		Logger::instance().log("[INFO] Test Case 3", "performed",
+			"[Test Result] Vector passed to function. Size: " + to_string(v.getLength()));
 	}
 
 	// Test Case 4: Returning a vector from a function.
@@ -62,7 +66,8 @@ namespace TestCases
 
 		Vector* v3 = utils.createVector();
 		utils.displayArr(*v3);
-		Logger::instance().log("[INFO] Test Case 4", "completed", "Vector returned from function. Size: " + to_string(v3->getLength()));
+		Logger::instance().log("[INFO] Test Case 4", "completed", 
+			"[Test Result] Vector returned from function. Size: " + to_string(v3->getLength()));
 
 		delete v3;
 	}
@@ -79,7 +84,8 @@ namespace TestCases
 		}
 
 		utils.displayArr(v);
-		Logger::instance().log("[INFO] Test Case 5", "completed", "Vector modified in loop. New size: " + to_string(v.getLength()));
+		Logger::instance().log("[INFO] Test Case 5", "completed", 
+			"[Test Result] Vector modified in loop. Size: " + to_string(v.getLength()));
 	}
 
 	// Test Case 6: Testing the copy constructor.
@@ -98,7 +104,8 @@ namespace TestCases
 
 		utils.displayArr(vCopy);
 		utils.displayArr(original);
-		Logger::instance().log("[INFO] Test Case 6", "completed", "Vector copy constructor tested.");
+		Logger::instance().log("[INFO] Test Case 6", "completed", 
+			"[Test Result] Vector Copied Using Copy Constructor. Copy Size: " + to_string(vCopy.getLength()));
 	}
 
 	// Test Case 7: Testing copy assignment.
@@ -117,7 +124,8 @@ namespace TestCases
 
 		utils.displayArr(vCopy);
 		utils.displayArr(original);
-		Logger::instance().log("[INFO] Test Case 7", "completed", "Vector copy assignment tested.");
+		Logger::instance().log("[INFO] Test Case 7", "completed", 
+			"[Test Result] Vector Copied Using Copy Assignment. Copy Size: " + to_string(vCopy.getLength()));
 	}
 
 	// Test Case 8: Testing the move constructor.
@@ -132,7 +140,8 @@ namespace TestCases
 		Vector vMoved = std::move(v);
 		utils.displayArr(vMoved);
 		utils.displayArr(v);
-		Logger::instance().log("[INFO] Test Case 8", "completed", "Vector move constructor tested.");
+		Logger::instance().log("[INFO] Test Case 8", "completed", 
+			"[Test Result] Vector Copied Using Move Constructor. Move Size: " + to_string(vMoved.getLength()));
 	}
 
 	// Test Case 9: Testing move assignment.
@@ -149,7 +158,8 @@ namespace TestCases
 
 		utils.displayArr(vTarget);
 		utils.displayArr(v);
-		Logger::instance().log("[INFO] Test Case 9", "completed", "Vector move assignment tested.");
+		Logger::instance().log("[INFO] Test Case 9", "completed", 
+			"[Test Result] Vector Copied Using Move Assignment. Move Size: " + to_string(vTarget.getLength()));
 	}
 
 	// Test Case 10: Creating a vector with an invalid capacity (0)
@@ -160,16 +170,14 @@ namespace TestCases
 		try
 		{
 			Logger::instance().log("[INFO] Test Case 10", "started",
-				"Attempting to create a vector with capacity 0.",
-				"Attempting to create a vector with capacity 0...");
+				"[Vector Info] Attempting to create a vector with capacity 0.");
+			
 			Vector v(0);
 		}
 		catch (const invalid_argument& e)
 		{
-			string errorMessage = "Error: " + string(e.what());
 			Logger::instance().log("[ERROR] Test Case 10", "failed",
-				"Exception caught: " + errorMessage,
-				errorMessage);
+				"[Test Result] Exception caught: Error: " + string(e.what()));
 
 		}
 	}
@@ -181,7 +189,9 @@ namespace TestCases
 
 		try
 		{
-			Logger::instance().log("[INFO] Test Case 11", "started", "Attempting to remove an element from an empty vector.");
+			Logger::instance().log("[INFO] Test Case 11", "started", 
+				"[Vector Info] Attempting to remove an element from an empty vector.");
+			
 			Vector v;
 
 			while (v.getLength() > 0)
@@ -192,7 +202,8 @@ namespace TestCases
 		}
 		catch (const underflow_error& e)
 		{
-			Logger::instance().log("[ERROR] Test Case 11", "failed", "Exception caught: " + string(e.what()));
+			Logger::instance().log("[ERROR] Test Case 11", "failed", 
+				"[Test Result] Exception caught: " + string(e.what()));
 		}
 	}
 }

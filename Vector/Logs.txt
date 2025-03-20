@@ -1,154 +1,154 @@
-2025-03-19 17:54:45 Logger/Constructor - initialised | Log file opened successfully
+2025-03-20 11:48:46 Logger/Constructor - initialised | Log file opened successfully
 
-2025-03-19 17:54:45 [INFO] Program Start - initialized | Starting test execution.
+2025-03-20 11:48:46 [INFO] Program Start - initialised | Starting test execution.
 
 -- Test Case 1: Creating Vector on Stack --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 3, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 6, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 9, New length: 3
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 12, New length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 3
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 6
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 9
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 3 | Value: 12
-2025-03-19 17:54:45 [INFO] Test Case 1 - completed | Vector created on stack. Size: 4
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 3  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 6  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 9  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 12  -> Current size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 3
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 6
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 9
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [3] -> 12
+2025-03-20 11:48:46 [INFO] Test Case 1 - completed | [Test Result] Vector created on stack. Size: 4
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 2: Creating Vector on Heap --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Parameterised constructor called. Capacity: 5
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 2, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 4, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 6, New length: 3
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 8, New length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 2
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 4
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 6
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 3 | Value: 8
-2025-03-19 17:54:45 [INFO] Test Case 2 - completed | Vector created on heap. Size: 4
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 5
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Parameterised constructor called. Capacity: 5
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 2  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 4  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 6  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 8  -> Current size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 2
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 4
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 6
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [3] -> 8
+2025-03-20 11:48:46 [INFO] Test Case 2 - completed | [Test Result] Vector created on heap. Size: 4
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 5
 
 -- Test Case 3: Passing Vector to Function --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 10, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 20, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 30, New length: 3
-2025-03-19 17:54:45 [INFO] Test Case 3 - performed | Vector passed to function. Size: 3
-2025-03-19 17:54:45 [INFO] Vector Processing - started | Using vector. Length: 3
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 3
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 10
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 20
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 30
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 10  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 20  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 30  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Processing - started | [Vector Info] Using vector passed by refernce in function. Length: 3
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 3
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 10
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 20
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 30
+2025-03-20 11:48:46 [INFO] Test Case 3 - performed | [Test Result] Vector passed to function. Size: 3
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 4: Returning Vector from Function --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [DEBUG] Vector Creation - successful | Created instance of Vector on heap
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 97, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 98, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 99, New length: 3
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 3
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 97
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 98
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 99
-2025-03-19 17:54:45 [INFO] Test Case 4 - completed | Vector returned from function. Size: 3
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [DEBUG] Vector Creation - successful | [Vector Info] Created instance of Vector on heap
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 97  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 98  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 99  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 3
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 97
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 98
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 99
+2025-03-20 11:48:46 [INFO] Test Case 4 - completed | [Test Result] Vector returned from function. Size: 3
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 5: Using Vector in a Loop --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 0, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 10, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 20, New length: 3
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 30, New length: 4
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 40, New length: 5
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 5
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 0
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 10
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 20
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 3 | Value: 30
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 4 | Value: 40
-2025-03-19 17:54:45 [INFO] Test Case 5 - completed | Vector modified in loop. New size: 5
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 0  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 10  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 20  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 30  -> Current size: 4
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 40  -> Current size: 5
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 5
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 0
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 10
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 20
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [3] -> 30
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [4] -> 40
+2025-03-20 11:48:46 [INFO] Test Case 5 - completed | [Test Result] Vector modified in loop. Size: 5
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 6: Using Copy Constructor --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 100, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 200, New length: 2
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 300, New length: 3
-2025-03-19 17:54:45 [DEBUG] Vector Copy Constructor - successful | Copy constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Remove Element - successful | Element removed. New length: 2
-2025-03-19 17:54:45 [INFO] Vector Remove Element - successful | Element removed. New length: 1
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 1
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 100
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 3
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 100
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 200
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 300
-2025-03-19 17:54:45 [INFO] Test Case 6 - completed | Vector copy constructor tested.
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 100  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 200  -> Current size: 2
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 300  -> Current size: 3
+2025-03-20 11:48:46 [DEBUG] Vector Copy Constructor - successful | [Vector Created] Copy constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Remove Element - successful | [Vector Update] Element removed. New length: 2
+2025-03-20 11:48:46 [INFO] Vector Remove Element - successful | [Vector Update] Element removed. New length: 1
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 1
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 100
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 3
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 100
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 200
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 300
+2025-03-20 11:48:46 [INFO] Test Case 6 - completed | [Test Result] Vector Copied Using Copy Constructor. Copy Size: 1
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 7: Copy Assignment --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 5, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 10, New length: 2
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [DEBUG] Vector Copy Assignment - started | Copy assignment started. Source capacity: 7
-2025-03-19 17:54:45 [DEBUG] Vector Copy Assignment - successful | Copy assignment completed. New capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 88, New length: 3
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 89, New length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 4
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 5
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 10
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 2 | Value: 88
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 3 | Value: 89
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 2
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 5
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 10
-2025-03-19 17:54:45 [INFO] Test Case 7 - completed | Vector copy assignment tested.
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 5  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 10  -> Current size: 2
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [DEBUG] Vector Copy Assignment - started | [Vector Info] Copy assignment started. Source capacity: 7
+2025-03-20 11:48:46 [DEBUG] Vector Copy Assignment - successful | [Vector Info] Copy assignment completed. New capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 88  -> Current size: 3
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 89  -> Current size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 4
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 5
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 10
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [2] -> 88
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [3] -> 89
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 2
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 5
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 10
+2025-03-20 11:48:46 [INFO] Test Case 7 - completed | [Test Result] Vector Copied Using Copy Assignment. Copy Size: 4
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
 
 -- Test Case 8: Using Move Constructor --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 7, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 14, New length: 2
-2025-03-19 17:54:45 [DEBUG] Vector Move Constructor - successful | Move constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 2
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 7
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 14
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 0
-2025-03-19 17:54:45 [INFO] Test Case 8 - completed | Vector move constructor tested.
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 0
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 7  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 14  -> Current size: 2
+2025-03-20 11:48:46 [DEBUG] Vector Move Constructor - successful | [Vector Created] Move constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 2
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 7
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 14
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 0
+2025-03-20 11:48:46 [INFO] Test Case 8 - completed | [Test Result] Vector Copied Using Move Constructor. Move Size: 2
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 0
 
 -- Test Case 9: Move Assignment --
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 15, New length: 1
-2025-03-19 17:54:45 [INFO] Vector Add Element - successful | Element added. Value: 30, New length: 2
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [DEBUG] Vector Move Assignment - started | Move assignment started. Source capacity: 7
-2025-03-19 17:54:45 [DEBUG] Vector Move Assignment - successful | Move assignment completed. New capacity: 7
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 2
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 0 | Value: 15
-2025-03-19 17:54:45 [INFO] Vector Display - element | Index 1 | Value: 30
-2025-03-19 17:54:45 [INFO] Vector Display - started | Displaying vector elements. Length: 0
-2025-03-19 17:54:45 [INFO] Test Case 9 - completed | Vector move assignment tested.
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 0
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 15  -> Current size: 1
+2025-03-20 11:48:46 [INFO] Vector Add Element - successful | [Vector Update] Added 30  -> Current size: 2
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [DEBUG] Vector Move Assignment - started | [Vector Info] Move assignment started. Source capacity: 7
+2025-03-20 11:48:46 [DEBUG] Vector Move Assignment - successful | [Vector Info] Move assignment completed. New capacity: 7
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 2
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [0] -> 15
+2025-03-20 11:48:46 [INFO] Vector Display - element |   [1] -> 30
+2025-03-20 11:48:46 [INFO] Vector Display - started | [Vector Content] Size: 0
+2025-03-20 11:48:46 [INFO] Test Case 9 - completed | [Test Result] Vector Copied Using Move Assignment. Move Size: 2
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 0
 
 -- Test Case 10: Invalid Capacity --
-2025-03-19 17:54:45 [INFO] Test Case 10 - started | Attempting to create a vector with capacity 0.
-2025-03-19 17:54:45 [ERROR] Vector Constructor - failed | Attempted to create a vector with capacity 0.
-2025-03-19 17:54:45 [ERROR] Test Case 10 - failed | Exception caught: Error: Capacity cannot be zero
+2025-03-20 11:48:46 [INFO] Test Case 10 - started | [Vector Info] Attempting to create a vector with capacity 0.
+2025-03-20 11:48:46 [ERROR] Vector Constructor - failed | [Vector Info] Attempted to create a vector with capacity 0.
+2025-03-20 11:48:46 [ERROR] Test Case 10 - failed | [Test Result] Exception caught: Error: Capacity cannot be zero
 
 -- Test Case 11: Removing from Empty Vector --
-2025-03-19 17:54:45 [INFO] Test Case 11 - started | Attempting to remove an element from an empty vector.
-2025-03-19 17:54:45 [DEBUG] Vector Constructor - successful | Default constructor called. Capacity: 7
-2025-03-19 17:54:45 [ERROR] Vector Remove Element - failed | Attempted to remove from an empty vector
-2025-03-19 17:54:45 [DEBUG] Vector Destructor - called | Destructor called. Capacity was: 7
-2025-03-19 17:54:45 [ERROR] Test Case 11 - failed | Exception caught: Cannot remove element from an empty vector
-2025-03-19 17:54:45 [INFO] Program End - completed | All test cases executed. Exiting program.
-2025-03-19 17:54:45 Logger/Destructor - closing | Log file closing
+2025-03-20 11:48:46 [INFO] Test Case 11 - started | [Vector Info] Attempting to remove an element from an empty vector.
+2025-03-20 11:48:46 [DEBUG] Vector Constructor - successful | [Vector Created] Default constructor called. Capacity: 7
+2025-03-20 11:48:46 [ERROR] Vector Remove Element - failed | [Vector Info] Attempted to remove from an empty vector
+2025-03-20 11:48:46 [DEBUG] Vector Destructor - called | [Vector Destroyed] Destructor called. Capacity was: 7
+2025-03-20 11:48:46 [ERROR] Test Case 11 - failed | [Test Result] Exception caught: Cannot remove element from an empty vector
+2025-03-20 11:48:46 [INFO] Program End - completed | All test cases executed. Exiting program.
+2025-03-20 11:48:46 Logger/Destructor - closing | Log file closing

@@ -63,7 +63,7 @@ string Logger::getCurrentTime()
 }
 
 // Log function that allows different console and log file messages.
-void Logger::log(const string& action, const string& status, const string& details, const string& consoleMessage)
+void Logger::log(const string& action, const string& status, const string& details)
 {
 	string timestamp = getCurrentTime();
 	string logMessage = timestamp + " " + action + " - " + status + " | " + details;
@@ -78,11 +78,7 @@ void Logger::log(const string& action, const string& status, const string& detai
 		cerr << "Error: log file is not open" << endl;
 	}
 
-	// If a console message was provided, print it.
-	if (!consoleMessage.empty())
-	{
-		cout << consoleMessage << endl;
-	}
+		cout << details << endl;
 }
 
 // Start of a test case block.

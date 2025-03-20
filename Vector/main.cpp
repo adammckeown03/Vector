@@ -8,7 +8,7 @@ int main()
 {
     VectorUtils utils;
 
-    Logger::instance().log("[INFO] Program Start", "initialized", "Starting test execution.");
+    Logger::instance().log("[INFO] Program Start", "initialised", "Starting test execution.");
 
     testCase1_CreateVectorOnStack(utils);
     testCase2_CreateVectorOnHeap(utils);
