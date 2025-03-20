@@ -16,7 +16,6 @@ public:
 
     void log(const std::string& action, const std::string& status, const std::string& details);
     void startTestCase(const std::string& testCaseName);
-    void logVectorContent(const std::string& context, const Vector& vec);
 
 private:
     Logger();

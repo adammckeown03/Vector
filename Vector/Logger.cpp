@@ -94,27 +94,3 @@ void Logger::startTestCase(const string& testCaseName)
     }
     cout << header << endl;
 }
-
-// Log vector content (for debugging or verification purposes)
-void Logger::logVectorContent(const string& context, const Vector& vec)
-{
-    string timestamp = getCurrentTime();
-    string logMessage = timestamp + " " + context + " (length: " + to_string(vec.getLength()) + "): { ";
-
-    for (size_t i = 0; i < vec.getLength(); i++)
-    {
-        logMessage += to_string(vec.getElement(i));
-        if (i < vec.getLength() - 1)
-        {
-            logMessage += ", ";
-        }
-    }
-    logMessage += " }";
-
-    if (logFile.is_open())
-    {
-        logFile << logMessage << endl;
-    }
-
-    cout << logMessage << endl;
-}
