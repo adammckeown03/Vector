@@ -1,4 +1,5 @@
 #include "VectorUtils.h"
+#include "TempUtils.h"
 #include "Logger.h"
 #include "TestCases.h"
 
@@ -7,6 +8,7 @@ using namespace TestCases;
 int main()
 {
     VectorUtils utils;
+    TempUtils temputils;
 
     Logger::instance().log("[INFO] Program Start", "initialised", "Starting test execution.");
 
@@ -25,6 +27,8 @@ int main()
 
     testCase10_InvalidCapacity();
     testCase11_RemoveFromEmpty();
+
+    testCase12_TempClassFunctions(temputils);
 
     Logger::instance().log("[INFO] Program End", "completed", "All test cases executed. Exiting program.");
 

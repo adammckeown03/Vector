@@ -18,19 +18,13 @@ public:
 	void addElement(int num);
 	void removeElement();
 	void resize();
-
-	size_t getLength() const { return _length; }
-
-	static int getObjectCount() { return objectCount; }
-
 	int getElement(size_t index) const { return _arr[index]; }
+	size_t getLength() const { return _length; }
 
 private:
 	int* _arr = nullptr;          // Pointer to dynamic array
 	size_t _capacity;             // Total allocated size
 	size_t _length;               // Number of elements in vector
-
-	static int objectCount;       // Static member to track object instances
 };
 
 #endif

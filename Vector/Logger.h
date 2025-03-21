@@ -9,7 +9,7 @@
 class Logger
 {
 public:
-    static Logger & instance();
+    static Logger& instance();
 
     Logger(const Logger&) = delete;
     Logger& operator=(const Logger&) = delete;

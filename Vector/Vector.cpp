@@ -6,16 +6,11 @@
 
 using namespace std;
 
-// Object count variable
-int Vector::objectCount = 0;
-
 // Default Constructor
 Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
-    objectCount++;
-
     Logger::instance().log("[DEBUG] Vector Constructor", "successful",
-        "Default constructor called. Capacity: " + to_string(_capacity));
+        "Vector Default constructor called. Capacity: " + to_string(_capacity));
 }
 
 // Parameterised Constructor
@@ -30,10 +25,8 @@ Vector::Vector(size_t size) : _capacity(size), _length(0)
     }
     _arr = new int[size];
 
-    objectCount++;
-
     Logger::instance().log("[DEBUG] Vector Constructor", "successful",
-        "Parameterised constructor called. Capacity: " + to_string(_capacity));
+        "Vector Parameterised constructor called. Capacity: " + to_string(_capacity));
 }
 
 // Copy Constructor
@@ -45,10 +38,8 @@ Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other.
     {
         _arr[i] = other._arr[i];
     }
-    objectCount++;
-
     Logger::instance().log("[DEBUG] Vector Constructor", "successful",
-        "Copy constructor called. Capacity: " + to_string(_capacity));
+        "Vector Copy constructor called. Capacity: " + to_string(_capacity));
 }
 
 // Move Constructor
@@ -58,10 +49,8 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
     other._capacity = 0;
     other._length = 0;
 
-    objectCount++;
-
     Logger::instance().log("[DEBUG] Vector Constructor", "successful",
-        "Move constructor called. Capacity: " + to_string(_capacity));
+        "Vector Move constructor called. Capacity: " + to_string(_capacity));
 }
 
 // Copy Assignment
@@ -70,7 +59,7 @@ Vector& Vector::operator=(const Vector& other)
     if (&other != this)
     {
         Logger::instance().log("[DEBUG] Vector Copy Assignment", "started",
-            "Copy assignment started. Source capacity: " + to_string(other._capacity));
+            "Vector Copy assignment started. Source capacity: " + to_string(other._capacity));
 
         delete[] _arr;
 
@@ -85,7 +74,7 @@ Vector& Vector::operator=(const Vector& other)
             _arr[i] = other._arr[i];
         }
         Logger::instance().log("[DEBUG] Vector Copy Assignment", "successful",
-            "Copy assignment completed. New capacity: " + to_string(_capacity));
+            "Vector Copy assignment completed. New capacity: " + to_string(_capacity));
     }
     return *this;
 }
@@ -96,7 +85,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
     if (&other != this)
     {
         Logger::instance().log("[DEBUG] Vector Move Assignment", "started",
-            "Move assignment started. Source capacity: " + to_string(other._capacity));
+            "Vector Move assignment started. Source capacity: " + to_string(other._capacity));
 
         delete[] _arr;
         _arr = other._arr;
@@ -108,7 +97,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
         other._length = 0;
 
         Logger::instance().log("[DEBUG] Vector Move Assignment", "successful",
-            "Move assignment completed. New capacity: " + to_string(_capacity));
+            "Vector Move assignment completed. New capacity: " + to_string(_capacity));
     }
     return *this;
 }
@@ -117,10 +106,9 @@ Vector& Vector::operator=(Vector&& other) noexcept
 Vector::~Vector()
 {
     delete[] _arr;
-    objectCount--;
 
     Logger::instance().log("[DEBUG] Vector Destructor", "called",
-        "Destructor called. Capacity was: " + to_string(_capacity));
+        "Vector Destructor called. Capacity was: " + to_string(_capacity));
 }
 
 // Add to end of Vector
@@ -136,7 +124,7 @@ void Vector::addElement(int num)
     _arr[_length++] = num;
 
     Logger::instance().log("[INFO] Vector Add Element", "successful",
-        "Added " + to_string(num) + "  -> Current size: " + to_string(_length));
+        "Added " + to_string(num) + " -> Current size: " + to_string(_length));
 }
 
 // Remove from end of Vector

@@ -2,6 +2,7 @@
 #define TESTCASES_H
 
 #include "VectorUtils.h"
+#include "TempUtils.h"
 
 namespace TestCases
 {
@@ -20,6 +21,8 @@ namespace TestCases
 
 	void testCase10_InvalidCapacity();
 	void testCase11_RemoveFromEmpty();
+
+	void testCase12_TempClassFunctions(TempUtils& temputils);
 }
 
 #endif

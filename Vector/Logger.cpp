@@ -72,10 +72,12 @@ void Logger::log(const string& action, const string& status, const string& detai
 
     // Console Output Formatting
     if (action == "[DEBUG] Vector Constructor" ||
+        action == "[DEBUG] Vector Destructor" ||
         action == "[INFO] Vector Content" ||
+        action == "[INFO] Vector Resize" ||
+        action == "[INFO] Function" ||
         action == "[INFO] Test Case" ||
-        action == "[ERROR] Test Case" ||
-        action == "[INFO] Vector Resize")
+        action == "[ERROR] Test Case")
     {
         cout << endl;
     }

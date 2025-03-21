@@ -4,6 +4,8 @@
 #include "Logger.h"
 #include "Vector.h"
 #include "VectorUtils.h"
+#include "Temp.h"
+#include "TempUtils.h"
 
 using namespace std;
 
@@ -215,5 +217,26 @@ namespace TestCases
 			Logger::instance().log("[ERROR] Test Case", "failed", 
 				"Exception caught: " + string(e.what()));
 		}
+	}
+	
+	void testCase12_TempClassFunctions(TempUtils& temputils)
+	{
+		Logger::instance().startTestCase("Test Case 12: Testing Temp Class ctors/dtors & functions");
+
+		Temp t1;
+		temputils.passByValue(t1);
+		
+		Logger::instance().log("[INFO] Test Case", "completed",
+			"Temp Vector Passed to Function by Value");
+
+		temputils.passByRef(t1);
+		
+		Logger::instance().log("[INFO] Test Case", "completed",
+			"Temp Vector Passed to Function by Reference");
+
+		Temp t2 = temputils.returnByValue();
+
+		Logger::instance().log("[INFO] Test Case", "completed",
+			"Temp Vector Returned by Value");
 	}
 }
