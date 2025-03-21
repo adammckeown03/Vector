@@ -13,9 +13,9 @@ Temp::Temp()
     v2.addElement(2);
     v3->addElement(3);
 
-    vectors.push_back(v1);
-    vectors.push_back(v2);
-    vectors.push_back(*v3);
+    _vectors.push_back(v1);
+    _vectors.push_back(v2);
+    _vectors.push_back(*v3);
 
     delete v3;
 }
@@ -24,14 +24,14 @@ Temp::Temp(const Temp& other)
 {
     Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Copy constructor called");
     
-    vectors = other.vectors;
+    _vectors = other._vectors;
 }
 
 Temp::Temp(Temp&& other) noexcept
 {
     Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Move constructor called");
     
-    vectors = std::move(other.vectors);
+    _vectors = std::move(other._vectors);
 }
 
 Temp& Temp::operator=(const Temp& other)
@@ -40,7 +40,7 @@ Temp& Temp::operator=(const Temp& other)
     
     if (this != &other)
     {
-        vectors = other.vectors;
+        _vectors = other._vectors;
     }
     return *this;
 }
@@ -51,7 +51,7 @@ Temp& Temp::operator=(Temp&& other) noexcept
     
     if (this != &other)
     {
-        vectors = std::move(other.vectors);
+        _vectors = std::move(other._vectors);
     }
     return *this;
 }
