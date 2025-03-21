@@ -7,9 +7,7 @@ class VectorUtils
 {
 public:
 	void displayArr(const Vector& v);
-
 	void useVector(const Vector& v);
-
 	Vector* createVector();
 };
 

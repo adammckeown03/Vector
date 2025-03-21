@@ -23,18 +23,21 @@ Temp::Temp()
 Temp::Temp(const Temp& other)
 {
     Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Copy constructor called");
+    
     vectors = other.vectors;
 }
 
 Temp::Temp(Temp&& other) noexcept
 {
     Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Move constructor called");
+    
     vectors = std::move(other.vectors);
 }
 
 Temp& Temp::operator=(const Temp& other)
 {
     Logger::instance().log("[DEBUG] Temp Copy Assignment", "called", "Temp Copy assignment completed");
+    
     if (this != &other)
     {
         vectors = other.vectors;
@@ -45,6 +48,7 @@ Temp& Temp::operator=(const Temp& other)
 Temp& Temp::operator=(Temp&& other) noexcept
 {
     Logger::instance().log("[DEBUG] Temp Move Assignment", "called", "Temp Move assignment completed");
+    
     if (this != &other)
     {
         vectors = std::move(other.vectors);

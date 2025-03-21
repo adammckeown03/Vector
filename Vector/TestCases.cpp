@@ -39,8 +39,8 @@ namespace TestCases
 		v2->addElement(6);
 		v2->addElement(8);
 
-		utils.displayArr(*v2)
-			;
+		utils.displayArr(*v2);
+
 		Logger::instance().log("[INFO] Test Case", "completed", 
 			"Vector created on heap. Size: " + to_string(v2->getLength()));
 
@@ -88,7 +88,6 @@ namespace TestCases
 		{
 			v.addElement(i * 10);
 		}
-
 		utils.displayArr(v);
 
 		Logger::instance().log("[INFO] Test Case", "completed", 
@@ -190,7 +189,6 @@ namespace TestCases
 		{
 			Logger::instance().log("[ERROR] Test Case", "failed",
 				"Exception caught: Error: " + string(e.what()));
-
 		}
 	}
 

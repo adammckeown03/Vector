@@ -1,8 +1,8 @@
 #ifndef TESTCASES_H
 #define TESTCASES_H
 
-#include "VectorUtils.h"
-#include "TempUtils.h"
+class VectorUtils;
+class TempUtils;
 
 namespace TestCases
 {

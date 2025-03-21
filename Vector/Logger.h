@@ -4,8 +4,6 @@
 #include <string>
 #include <fstream>
 
-#include "Vector.h"
-
 class Logger
 {
 public:

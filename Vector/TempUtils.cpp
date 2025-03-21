@@ -14,6 +14,7 @@ void TempUtils::passByRef(const Temp& temp)
 Temp TempUtils::returnByValue()
 {
     Logger::instance().log("[INFO] Function", "called", "Returning Temp by value");
+    
     Temp t;
     return t;
 }
