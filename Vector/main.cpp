@@ -10,7 +10,8 @@ int main()
     VectorUtils utils;
     TempUtils temputils;
 
-    Logger::instance().log("[INFO] Program Start", "initialised", "Starting test execution.");
+    Logger::instance().log("[INFO]",
+        "Program Start. Starting test execution.");
 
     testCase1_CreateVectorOnStack(utils);
     testCase2_CreateVectorOnHeap(utils);
@@ -30,7 +31,8 @@ int main()
 
     testCase12_TempClassFunctions(temputils);
 
-    Logger::instance().log("[INFO] Program End", "completed", "All test cases executed. Exiting program.");
+    Logger::instance().log("[INFO]",
+        "Program End. All test cases executed. Exiting program.");
 
     return 0;
 }

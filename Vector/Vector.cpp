@@ -9,7 +9,7 @@ using namespace std;
 // Default Constructor
 Vector::Vector() : _arr(new int[7]), _capacity(7), _length(0)
 {
-    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+    Logger::instance().log("[DEBUG]",
         "Vector Default constructor called. Capacity: " + to_string(_capacity));
 }
 
@@ -18,14 +18,14 @@ Vector::Vector(size_t size) : _capacity(size), _length(0)
 {
     if (size == 0)
     {
-        Logger::instance().log("[ERROR] Vector Constructor", "failed",
+        Logger::instance().log("[ERROR]",
             "Attempted to create a vector with capacity 0.");
 
         throw invalid_argument("Capacity cannot be zero");
     }
     _arr = new int[size];
 
-    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+    Logger::instance().log("[DEBUG]",
         "Vector Parameterised constructor called. Capacity: " + to_string(_capacity));
 }
 
@@ -38,7 +38,7 @@ Vector::Vector(const Vector& other) : _capacity(other._capacity), _length(other.
     {
         _arr[i] = other._arr[i];
     }
-    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+    Logger::instance().log("[DEBUG]",
         "Vector Copy constructor called. Capacity: " + to_string(_capacity));
 }
 
@@ -49,7 +49,7 @@ Vector::Vector(Vector&& other) noexcept : _arr(other._arr), _capacity(other._cap
     other._capacity = 0;
     other._length = 0;
 
-    Logger::instance().log("[DEBUG] Vector Constructor", "successful",
+    Logger::instance().log("[DEBUG]",
         "Vector Move constructor called. Capacity: " + to_string(_capacity));
 }
 
@@ -58,7 +58,7 @@ Vector& Vector::operator=(const Vector& other)
 {
     if (&other != this)
     {
-        Logger::instance().log("[DEBUG] Vector Copy Assignment", "started",
+        Logger::instance().log("[DEBUG]",
             "Vector Copy assignment started. Source capacity: " + to_string(other._capacity));
 
         delete[] _arr;
@@ -73,7 +73,7 @@ Vector& Vector::operator=(const Vector& other)
         {
             _arr[i] = other._arr[i];
         }
-        Logger::instance().log("[DEBUG] Vector Copy Assignment", "successful",
+        Logger::instance().log("[DEBUG]",
             "Vector Copy assignment completed. New capacity: " + to_string(_capacity));
     }
     return *this;
@@ -84,7 +84,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
 {
     if (&other != this)
     {
-        Logger::instance().log("[DEBUG] Vector Move Assignment", "started",
+        Logger::instance().log("[DEBUG]",
             "Vector Move assignment started. Source capacity: " + to_string(other._capacity));
 
         delete[] _arr;
@@ -96,7 +96,7 @@ Vector& Vector::operator=(Vector&& other) noexcept
         other._capacity = 0;
         other._length = 0;
 
-        Logger::instance().log("[DEBUG] Vector Move Assignment", "successful",
+        Logger::instance().log("[DEBUG]",
             "Vector Move assignment completed. New capacity: " + to_string(_capacity));
     }
     return *this;
@@ -107,7 +107,7 @@ Vector::~Vector()
 {
     delete[] _arr;
 
-    Logger::instance().log("[DEBUG] Vector Destructor", "called",
+    Logger::instance().log("[DEBUG]",
         "Vector Destructor called. Capacity was: " + to_string(_capacity));
 }
 
@@ -116,14 +116,14 @@ void Vector::addElement(int num)
 {
     if (_length == _capacity)
     {
-        Logger::instance().log("[INFO] Vector Resize", "needed",
+        Logger::instance().log("[INFO]",
             "Capacity reached. Resizing vector. Old capacity: " + to_string(_capacity) + ", new capacity: " + to_string(_capacity * 2));
 
         resize();
     }
     _arr[_length++] = num;
 
-    Logger::instance().log("[INFO] Vector Add Element", "successful",
+    Logger::instance().log("[UPDATE]",
         "Added " + to_string(num) + " -> Current size: " + to_string(_length));
 }
 
@@ -132,21 +132,21 @@ void Vector::removeElement()
 {
     if (_length == 0)
     {
-        Logger::instance().log("[ERROR] Vector Remove Element", "failed",
+        Logger::instance().log("[ERROR]",
             "Attempted to remove from an empty vector");
         
         throw underflow_error("Cannot remove element from an empty vector");
     }
     _length--;
 
-    Logger::instance().log("[INFO] Vector Remove Element", "successful",
+    Logger::instance().log("[UPDATE]",
         "Element removed. New length: " + to_string(_length));
 }
 
 // Resizes the vector
 void Vector::resize()
 {
-    Logger::instance().log("[INFO] Vector Resize", "started",
+    Logger::instance().log("[INFO]",
         "Reallocating memory. Current capacity: " + to_string(_capacity));
 
     try
@@ -160,12 +160,12 @@ void Vector::resize()
         _arr = newArr;
         _capacity *= 2;
 
-        Logger::instance().log("[INFO] Vector Resize", "successful",
+        Logger::instance().log("[INFO]",
             "Reallocation complete. New capacity: " + to_string(_capacity));
     }
     catch (const bad_alloc& e)
     {
-        Logger::instance().log("[ERROR] Vector Resize", "failed",
+        Logger::instance().log("[ERROR]",
             "Memory allocation failed: " + string(e.what()));
 
         throw;

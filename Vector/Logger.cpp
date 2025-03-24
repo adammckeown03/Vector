@@ -25,7 +25,7 @@ Logger::Logger()
     }
     else
     {
-        log("[INFO] Logger", "initialized", "Log file opened successfully");
+        log("[INFO]", "Log file opened successfully");
     }
 }
 
@@ -34,7 +34,7 @@ Logger::~Logger()
 {
     if (logFile.is_open())
     {
-        log("[INFO] Logger", "closing", "Log file closing");
+        log("[INFO]", "Log file closing");
         logFile.close();
     }
 }
@@ -55,10 +55,10 @@ string Logger::getCurrentTime()
 }
 
 // Log function that allows different console and log file messages.
-void Logger::log(const string& action, const string& status, const string& details)
+void Logger::log(const string& action, const string& details)
 {
     string timestamp = getCurrentTime();
-    string logMessage = timestamp + " " + action + " - " + status + " | " + details;
+    string logMessage = timestamp + " " + action + " | " + details;
 
     // Log File Output
     if (logFile.is_open())
@@ -71,13 +71,9 @@ void Logger::log(const string& action, const string& status, const string& detai
     }
 
     // Console Output Formatting
-    if (action == "[DEBUG] Vector Constructor" ||
-        action == "[DEBUG] Vector Destructor" ||
-        action == "[INFO] Vector Content" ||
-        action == "[INFO] Vector Resize" ||
-        action == "[INFO] Function" ||
-        action == "[INFO] Test Case" ||
-        action == "[ERROR] Test Case")
+    if (action == "[DEBUG]" ||
+        action == "[INFO]" ||
+        action == "[ERROR]")
     {
         cout << endl;
     }

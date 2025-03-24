@@ -8,12 +8,12 @@ using namespace std;
 // Display the elements of the vector.
 void VectorUtils::displayArr(const Vector& v)
 {
-    Logger::instance().log("[INFO] Vector Content", "started",
+    Logger::instance().log("[INFO]",
         "Displaying Vector:");
 
     for (size_t i = 0; i < v.getLength(); ++i)
     {
-        Logger::instance().log("[INFO] Vector Display", "element",
+        Logger::instance().log("[CONTENT]",
             "  [" + to_string(i) + "] -> " + to_string(v.getElement(i)));
     }
 }
@@ -21,8 +21,8 @@ void VectorUtils::displayArr(const Vector& v)
 // Processes a vector by displaying it and printing its size.
 void VectorUtils::useVector(const Vector& v)
 {
-    Logger::instance().log("[INFO] Vector Processing", "started",
-        "Using vector passed by refernce in function. Length: " + to_string(v.getLength()));
+    Logger::instance().log("[INFO]",
+        "Using vector passed by reference in function. Length: " + to_string(v.getLength()));
 
     displayArr(v);
 }
@@ -32,7 +32,7 @@ Vector* VectorUtils::createVector()
 {
     Vector* v = new Vector();
 
-    Logger::instance().log("[DEBUG] Vector Creation", "successful",
+    Logger::instance().log("[DEBUG]",
         "Created instance of Vector on heap");
 
     v->addElement(97);

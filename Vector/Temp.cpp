@@ -3,7 +3,8 @@
 
 Temp::Temp()
 {
-    Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Default constructor called");
+    Logger::instance().log("[DEBUG]",
+        "Temp Default constructor called");
 
     Vector v1;
     Vector v2(5);
@@ -22,21 +23,24 @@ Temp::Temp()
 
 Temp::Temp(const Temp& other)
 {
-    Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Copy constructor called");
+    Logger::instance().log("[DEBUG]", 
+        "Temp Copy constructor called");
     
     _vectors = other._vectors;
 }
 
 Temp::Temp(Temp&& other) noexcept
 {
-    Logger::instance().log("[DEBUG] Vector Constructor", "called", "Temp Move constructor called");
+    Logger::instance().log("[DEBUG]", 
+        "Temp Move constructor called");
     
     _vectors = std::move(other._vectors);
 }
 
 Temp& Temp::operator=(const Temp& other)
 {
-    Logger::instance().log("[DEBUG] Temp Copy Assignment", "called", "Temp Copy assignment completed");
+    Logger::instance().log("[DEBUG]", 
+        "Temp Copy assignment completed");
     
     if (this != &other)
     {
@@ -47,7 +51,8 @@ Temp& Temp::operator=(const Temp& other)
 
 Temp& Temp::operator=(Temp&& other) noexcept
 {
-    Logger::instance().log("[DEBUG] Temp Move Assignment", "called", "Temp Move assignment completed");
+    Logger::instance().log("[DEBUG]", 
+        "Temp Move assignment completed");
     
     if (this != &other)
     {
@@ -58,5 +63,6 @@ Temp& Temp::operator=(Temp&& other) noexcept
 
 Temp::~Temp()
 {
-    Logger::instance().log("[DEBUG] Vector Destructor", "called", "Temp Destuctor called");
+    Logger::instance().log("[DEBUG]", 
+        "Temp Destructor called");
 }

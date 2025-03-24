@@ -3,17 +3,20 @@
 
 void TempUtils::passByValue(Temp temp)
 {
-    Logger::instance().log("[INFO] Function", "called", "Passing Temp by value");
+    Logger::instance().log("[INFO]",
+        "Passing Temp by value");
 }
 
 void TempUtils::passByRef(const Temp& temp)
 {
-    Logger::instance().log("[INFO] Function", "called", "Passing Temp by reference");
+    Logger::instance().log("[INFO]",
+        "Passing Temp by reference");
 }
 
 Temp TempUtils::returnByValue()
 {
-    Logger::instance().log("[INFO] Function", "called", "Returning Temp by value");
+    Logger::instance().log("[INFO]",
+        "Returning Temp by value");
     
     Temp t;
     return t;
